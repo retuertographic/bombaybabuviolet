@@ -149,8 +149,10 @@ WooCommerce product/voucher pages. Links to those keep pointing at bombay-babu.c
 
 ## Known differences
 
-- **Forms** (Elementor forms, e.g. influencers page) have no backend; submitting shows a
-  "not connected" message.
+- **Forms** (Elementor forms: quick-booking popups, influencers, stop SMS) are sent to
+  WhatsApp instead of WordPress (`whatsapp-form.ts`): after validation the visitor's
+  WhatsApp opens with the filled-in fields. Bookings go to the chosen restaurant's number;
+  other forms go to 660 292 929 (`DEFAULT_WHATSAPP`).
 - **Shopping cart / Order button / voucher purchase** link to the live WooCommerce shop.
 - **"Bombay Babu AI chat"** bubble (third-party script) is not included.
 - **Real3D flipbook**: replaced with a simpler page viewer (spreads, arrows, swipe,

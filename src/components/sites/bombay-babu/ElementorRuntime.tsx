@@ -3,6 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { stripBase } from "@/lib/bombay-babu/base-path";
+import { sendFormToWhatsApp } from "./whatsapp-form";
 
 interface Props {
   route: string;
@@ -346,18 +347,17 @@ export function ElementorRuntime({ route, lang, bodyClass }: Props) {
       });
     };
 
-    // Elementor forms post to WordPress' admin-ajax; there is no backend here.
+    // Elementor forms post to WordPress' admin-ajax; here they are sent to WhatsApp instead.
     const onSubmit = (e: SubmitEvent) => {
       const form = e.target as HTMLFormElement;
       if (!form.classList.contains("elementor-form")) return;
       e.preventDefault();
       form.querySelector(".elementor-message")?.remove();
+      const result = sendFormToWhatsApp(form, lang);
       const msg = document.createElement("div");
-      msg.className = "elementor-message elementor-message-danger";
+      msg.className = `elementor-message ${result.ok ? "elementor-message-success" : "elementor-message-danger"}`;
       msg.setAttribute("role", "alert");
-      msg.textContent = lang.startsWith("es")
-        ? "Este formulario no está conectado en esta copia del sitio."
-        : "This form is not connected in this copy of the site.";
+      msg.textContent = result.message;
       form.appendChild(msg);
     };
 
