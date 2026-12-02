@@ -1,33 +1,27 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { globalStylesheets } from "@/lib/bombay-babu/content";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Website Clone",
-  description: "Pixel-perfect website clone",
+  metadataBase: new URL("https://bombay-babu.com"),
+  title: "Bombay Babu Restaurants",
+  icons: { icon: "/sites/bombay-babu/favicon.png" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+// Body classes shared by every source page (theme, kit and plugin hooks the
+// stylesheets target). Page-specific classes are added by ElementorRuntime.
+const BODY_CLASS =
+  "wp-singular page-template-default page wp-custom-logo wp-embed-responsive wp-theme-hello-elementor theme-hello-elementor woocommerce-no-js hello-elementor-default elementor-default elementor-kit-8265 elementor-page";
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html lang="en">
+      <body className={BODY_CLASS}>
+        {globalStylesheets.map((href) => (
+          <link key={href} rel="stylesheet" href={href} precedence="bb-global" />
+        ))}
+        {children}
+      </body>
     </html>
   );
 }

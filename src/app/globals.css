@@ -1,130 +1,227 @@
-@import "tailwindcss";
-@import "tw-animate-css";
-@import "shadcn/tailwind.css";
+/*
+ * The bombay-babu.com clone is styled by the source's own stylesheets
+ * (Hello Elementor reset, Elementor, plugins, per-page Elementor CSS) which the
+ * layout and pages load in their original order. Tailwind is kept for new
+ * work, without its preflight so it does not fight the theme reset.
+ */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
 
-@custom-variant dark (&:is(.dark *));
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
-  --font-heading: var(--font-sans);
-  --color-sidebar-ring: var(--sidebar-ring);
-  --color-sidebar-border: var(--sidebar-border);
-  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
-  --color-sidebar-accent: var(--sidebar-accent);
-  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
-  --color-sidebar-primary: var(--sidebar-primary);
-  --color-sidebar-foreground: var(--sidebar-foreground);
-  --color-sidebar: var(--sidebar);
-  --color-chart-5: var(--chart-5);
-  --color-chart-4: var(--chart-4);
-  --color-chart-3: var(--chart-3);
-  --color-chart-2: var(--chart-2);
-  --color-chart-1: var(--chart-1);
-  --color-ring: var(--ring);
-  --color-input: var(--input);
-  --color-border: var(--border);
-  --color-destructive: var(--destructive);
-  --color-accent-foreground: var(--accent-foreground);
-  --color-accent: var(--accent);
-  --color-muted-foreground: var(--muted-foreground);
-  --color-muted: var(--muted);
-  --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary: var(--secondary);
-  --color-primary-foreground: var(--primary-foreground);
-  --color-primary: var(--primary);
-  --color-popover-foreground: var(--popover-foreground);
-  --color-popover: var(--popover);
-  --color-card-foreground: var(--card-foreground);
-  --color-card: var(--card);
-  --radius-sm: calc(var(--radius) * 0.6);
-  --radius-md: calc(var(--radius) * 0.8);
-  --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) * 1.4);
-  --radius-2xl: calc(var(--radius) * 1.8);
-  --radius-3xl: calc(var(--radius) * 2.2);
-  --radius-4xl: calc(var(--radius) * 2.6);
+/* ---- Elementor popup dialog (built by Elementor's frontend JS on the source) ---- */
+.elementor-popup-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.8);
+  overflow-y: auto;
+}
+.elementor-popup-modal .dialog-widget-content {
+  position: relative;
+  margin: auto;
+}
+.elementor-popup-modal .dialog-close-button {
+  cursor: pointer;
 }
 
-:root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
-  --card: oklch(1 0 0);
-  --card-foreground: oklch(0.145 0 0);
-  --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.145 0 0);
-  --primary: oklch(0.205 0 0);
-  --primary-foreground: oklch(0.985 0 0);
-  --secondary: oklch(0.97 0 0);
-  --secondary-foreground: oklch(0.205 0 0);
-  --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.556 0 0);
-  --accent: oklch(0.97 0 0);
-  --accent-foreground: oklch(0.205 0 0);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.922 0 0);
-  --input: oklch(0.922 0 0);
-  --ring: oklch(0.708 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --radius: 0.625rem;
-  --sidebar: oklch(0.985 0 0);
-  --sidebar-foreground: oklch(0.145 0 0);
-  --sidebar-primary: oklch(0.205 0 0);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.97 0 0);
-  --sidebar-accent-foreground: oklch(0.205 0 0);
-  --sidebar-border: oklch(0.922 0 0);
-  --sidebar-ring: oklch(0.708 0 0);
+/* ---- background slideshow ---- */
+.bb-slideshow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  z-index: 0;
+  border-radius: inherit;
+}
+.bb-slideshow__slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition-property: opacity;
 }
 
-.dark {
-  --background: oklch(0.145 0 0);
-  --foreground: oklch(0.985 0 0);
-  --card: oklch(0.205 0 0);
-  --card-foreground: oklch(0.985 0 0);
-  --popover: oklch(0.205 0 0);
-  --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.922 0 0);
-  --primary-foreground: oklch(0.205 0 0);
-  --secondary: oklch(0.269 0 0);
-  --secondary-foreground: oklch(0.985 0 0);
-  --muted: oklch(0.269 0 0);
-  --muted-foreground: oklch(0.708 0 0);
-  --accent: oklch(0.269 0 0);
-  --accent-foreground: oklch(0.985 0 0);
-  --destructive: oklch(0.704 0.191 22.216);
-  --border: oklch(1 0 0 / 10%);
-  --input: oklch(1 0 0 / 15%);
-  --ring: oklch(0.556 0 0);
-  --chart-1: oklch(0.87 0 0);
-  --chart-2: oklch(0.556 0 0);
-  --chart-3: oklch(0.439 0 0);
-  --chart-4: oklch(0.371 0 0);
-  --chart-5: oklch(0.269 0 0);
-  --sidebar: oklch(0.205 0 0);
-  --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
-  --sidebar-primary-foreground: oklch(0.985 0 0);
-  --sidebar-accent: oklch(0.269 0 0);
-  --sidebar-accent-foreground: oklch(0.985 0 0);
-  --sidebar-border: oklch(1 0 0 / 10%);
-  --sidebar-ring: oklch(0.556 0 0);
+/* ---- cookie bar (inline styles were applied by the plugin's JS) ---- */
+#cookie-law-info-bar.bb-cookie-bar {
+  display: block;
+  position: fixed;
+  inset: auto auto 15px 15px;
+  width: 300px;
+  max-height: calc(100vh - 30px);
+  overflow: auto;
+  box-sizing: border-box;
+  background-color: rgb(105, 16, 75);
+  color: #fff;
+  font-family: inherit;
+  z-index: 9998;
+}
+@media (max-width: 767px) {
+  #cookie-law-info-bar.bb-cookie-bar {
+    width: calc(100% - 30px);
+  }
 }
 
-@layer base {
-  * {
-    @apply border-border outline-ring/50;
+/* ---- image lightbox ---- */
+.bb-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.9);
+}
+.bb-lightbox figure {
+  margin: 0;
+  max-width: 90vw;
+  text-align: center;
+  color: #fff;
+}
+.bb-lightbox img {
+  max-width: 90vw;
+  max-height: 85vh;
+  object-fit: contain;
+}
+.bb-lightbox figcaption {
+  margin-top: 10px;
+  font-size: 14px;
+}
+.bb-lightbox button {
+  position: absolute;
+  background: none;
+  border: 0;
+  color: #fff;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 16px;
+}
+.bb-lightbox__close {
+  top: 0;
+  right: 0;
+}
+.bb-lightbox__prev {
+  left: 0;
+}
+.bb-lightbox__next {
+  right: 0;
+}
+
+/* ---- flipbook (Real3D Flipbook replacement) ---- */
+.bb-flipbook {
+  position: relative;
+  width: 100%;
+  background: #4a4a4a;
+  user-select: none;
+}
+.bb-flipbook__stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px 60px;
+  min-height: 600px;
+}
+.bb-flipbook__spread {
+  display: flex;
+  justify-content: center;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.45);
+}
+.bb-flipbook__page {
+  display: block;
+  max-height: 85vh;
+  max-width: 42vw;
+  width: auto;
+  height: auto;
+}
+.bb-flipbook__spread .bb-flipbook__page:only-child {
+  max-width: 80vw;
+}
+.bb-flipbook:fullscreen .bb-flipbook__page {
+  max-height: calc(100vh - 110px);
+}
+.bb-flipbook__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #fff;
+  font-size: 30px;
+  padding: 10px;
+  cursor: pointer;
+  opacity: 0.8;
+}
+.bb-flipbook__arrow:disabled {
+  opacity: 0.2;
+  cursor: default;
+}
+.bb-flipbook__arrow--prev {
+  left: 10px;
+}
+.bb-flipbook__arrow--next {
+  right: 10px;
+}
+.bb-flipbook__bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.35);
+  color: #fff;
+  font: 13px/1 Arial, sans-serif;
+}
+.bb-flipbook__bar button {
+  background: none;
+  border: 0;
+  color: #fff;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+.bb-flipbook__bar span {
+  min-width: 70px;
+  text-align: center;
+}
+@media (max-width: 767px) {
+  .bb-flipbook__stage {
+    padding: 20px 44px;
   }
-  body {
-    @apply bg-background text-foreground;
+  .bb-flipbook__page,
+  .bb-flipbook__spread .bb-flipbook__page:only-child {
+    max-width: 100%;
   }
-  html {
-    @apply font-sans;
-  }
+}
+
+#cookie-law-info-bar.bb-cookie-bar {
+  padding: 32px 30px;
+  font: 300 15px/22.5px Arial, Helvetica, sans-serif;
+  box-shadow: rgba(172, 171, 171, 0.3) 0px -1px 10px 0px;
+}
+.bb-cookie-bar .cli-bar-container {
+  display: block;
+}
+.bb-cookie-bar .cli-bar-message {
+  width: auto;
+  margin-bottom: 15px;
+  font-size: 13.3333px;
+  line-height: 18px;
+}
+.bb-cookie-bar .cli-bar-btn_container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px 5px;
+  margin: 0;
+}
+.bb-cookie-bar .cli-plugin-button {
+  display: inline-block;
+  padding: 9px 12px;
+  font: 13px/13px Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  margin: 0 !important;
+}
+
+/* Elementor hides popup documents until its JS moves them into a dialog. */
+.elementor-popup-modal [data-elementor-type="popup"]:not(.elementor-edit-area) {
+  display: block;
 }

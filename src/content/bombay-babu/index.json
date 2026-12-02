@@ -1,0 +1,500 @@
+[
+ {
+  "route": "/",
+  "slug": "home",
+  "title": "Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/allergens/",
+  "slug": "allergens",
+  "title": "Allergens - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/daily-menu/",
+  "slug": "daily-menu",
+  "title": "Daily Menu - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/de/getraenkekarte/",
+  "slug": "de__getraenkekarte",
+  "title": "Getränkekarte - Bombay Babu Restaurants",
+  "lang": "de-DE"
+ },
+ {
+  "route": "/de/speisekarte/",
+  "slug": "de__speisekarte",
+  "title": "Speisekarte - Bombay Babu Restaurants",
+  "lang": "de-DE"
+ },
+ {
+  "route": "/delivery-pr/",
+  "slug": "delivery-pr",
+  "title": "Delivery PR - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/delivery/",
+  "slug": "delivery",
+  "title": "Delivery - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/drinks-menu/",
+  "slug": "drinks-menu",
+  "title": "Drinks Menu - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/es/",
+  "slug": "es",
+  "title": "Restaurantes Bombay Babu",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/alergenos/",
+  "slug": "es__alergenos",
+  "title": "Alérgenos - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/aviso-legal/",
+  "slug": "es__aviso-legal",
+  "title": "Aviso Legal - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/comerciales/",
+  "slug": "es__comerciales",
+  "title": "Comerciales - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/cupones/",
+  "slug": "es__cupones",
+  "title": "Cupones - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/delivery-pr/",
+  "slug": "es__delivery-pr",
+  "title": "Pedido Online - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/halal/",
+  "slug": "es__halal",
+  "title": "Halal - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/la-tejita-promos/",
+  "slug": "es__la-tejita-promos",
+  "title": "La Tejita promos - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/live-music/",
+  "slug": "es__live-music",
+  "title": "Live Music - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/mapa-de-web/",
+  "slug": "es__mapa-de-web",
+  "title": "Mapa de web - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/menu-de-bebidas/",
+  "slug": "es__menu-de-bebidas",
+  "title": "Menú de bebidas - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/menu-kebabs/",
+  "slug": "es__menu-kebabs",
+  "title": "Menú Kebabs - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/menu-sin-gluten/",
+  "slug": "es__menu-sin-gluten",
+  "title": "Menú sin gluten - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/menu-vegano/",
+  "slug": "es__menu-vegano",
+  "title": "Menú vegano - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/menu/",
+  "slug": "es__menu",
+  "title": "Menú - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/pedidos/",
+  "slug": "es__pedidos",
+  "title": "Pedidos - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/politica-de-cookies/",
+  "slug": "es__politica-de-cookies",
+  "title": "Política de Cookies - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/politica-de-privacidad/",
+  "slug": "es__politica-de-privacidad",
+  "title": "Política de Privacidad - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/portal-de-transparencia/",
+  "slug": "es__portal-de-transparencia",
+  "title": "Portal de Transparencia - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/reservas-bonos-vip/",
+  "slug": "es__reservas-bonos-vip",
+  "title": "Reservas Bonos Vip - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/reservas/",
+  "slug": "es__reservas",
+  "title": "Reservas - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/restaurante-callao-salvaje/",
+  "slug": "es__restaurante-callao-salvaje",
+  "title": "Restaurante Callao Salvaje - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/restaurante-duke-shops/",
+  "slug": "es__restaurante-duke-shops",
+  "title": "Restaurante Duke Shops - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/restaurante-la-gran-manzana/",
+  "slug": "es__restaurante-la-gran-manzana",
+  "title": "Restaurante La Gran Manzana - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/restaurante-la-tejita-street-market/",
+  "slug": "es__restaurante-la-tejita-street-market",
+  "title": "Restaurante La Tejita Street Market - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/restaurante-playa-la-arena/",
+  "slug": "es__restaurante-playa-la-arena",
+  "title": "Restaurante Playa la Arena - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/restaurante-playa-paraiso/",
+  "slug": "es__restaurante-playa-paraiso",
+  "title": "Restaurante Playa Paraíso - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/restaurante-santa-cruz/",
+  "slug": "es__restaurante-santa-cruz",
+  "title": "Restaurante Santa Cruz - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/restaurante-torviscas-playa/",
+  "slug": "es__restaurante-torviscas-playa",
+  "title": "Restaurante Torviscas Playa - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/restaurantes/",
+  "slug": "es__restaurantes",
+  "title": "Restaurantes - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/stop-sms/",
+  "slug": "es__stop-sms",
+  "title": "STOP SMS - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/terminos-y-condiciones/",
+  "slug": "es__terminos-y-condiciones",
+  "title": "Términos y Condiciones - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/es/vales-regalo/",
+  "slug": "es__vales-regalo",
+  "title": "Vales Regalo - Bombay Babu Restaurants",
+  "lang": "es-ES"
+ },
+ {
+  "route": "/event-countdown-pro/",
+  "slug": "event-countdown-pro",
+  "title": "event-countdown-pro - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/festive-menus/",
+  "slug": "festive-menus",
+  "title": "Festive Menus - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/fr/carte-des-boissons/",
+  "slug": "fr__carte-des-boissons",
+  "title": "Carte des boissons - Bombay Babu Restaurants",
+  "lang": "fr-FR"
+ },
+ {
+  "route": "/fr/le-menu/",
+  "slug": "fr__le-menu",
+  "title": "Le Menu - Bombay Babu Restaurants",
+  "lang": "fr-FR"
+ },
+ {
+  "route": "/gift-vouchers/",
+  "slug": "gift-vouchers",
+  "title": "Gift Vouchers - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/gluten-free-menu/",
+  "slug": "gluten-free-menu",
+  "title": "Gluten Free Menu - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/halal/",
+  "slug": "halal",
+  "title": "Halal - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/holi-costa-adeje-june-8th-2025/",
+  "slug": "holi-costa-adeje-june-8th-2025",
+  "title": "Holi Costa Adeje June 8th 2025 - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/influencers/",
+  "slug": "influencers",
+  "title": "Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/kebabs-menu/",
+  "slug": "kebabs-menu",
+  "title": "Kebabs Menu - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/la-tejita-promos/",
+  "slug": "la-tejita-promos",
+  "title": "La Tejita promos - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/live-music/",
+  "slug": "live-music",
+  "title": "Live Music - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/menu/",
+  "slug": "menu",
+  "title": "Menu - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/menus-festivos/",
+  "slug": "menus-festivos",
+  "title": "Menús Festivos - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/nl/drankenmenu/",
+  "slug": "nl__drankenmenu",
+  "title": "Drankenmenu - Bombay Babu Restaurants",
+  "lang": "nl-NL"
+ },
+ {
+  "route": "/nl/menu/",
+  "slug": "nl__menu",
+  "title": "Menu - Bombay Babu Restaurants",
+  "lang": "nl-NL"
+ },
+ {
+  "route": "/no/drikkemeny/",
+  "slug": "no__drikkemeny",
+  "title": "Drikkemeny - Bombay Babu Restaurants",
+  "lang": "nb-NO"
+ },
+ {
+  "route": "/no/matmeny/",
+  "slug": "no__matmeny",
+  "title": "Matmeny - Bombay Babu Restaurants",
+  "lang": "nb-NO"
+ },
+ {
+  "route": "/reservations-world-cup/",
+  "slug": "reservations-world-cup",
+  "title": "Reservations - world cup - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/reservations/",
+  "slug": "reservations",
+  "title": "Reservations - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/restaurant-callao-salvaje/",
+  "slug": "restaurant-callao-salvaje",
+  "title": "Restaurant Callao Salvaje - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/restaurant-duke-shops/",
+  "slug": "restaurant-duke-shops",
+  "title": "Restaurant Duke Shops - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/restaurant-la-gran-manzana/",
+  "slug": "restaurant-la-gran-manzana",
+  "title": "Restaurant La Gran Manzana - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/restaurant-la-tejita-street-market/",
+  "slug": "restaurant-la-tejita-street-market",
+  "title": "Restaurant La Tejita Street Market - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/restaurant-playa-la-arena/",
+  "slug": "restaurant-playa-la-arena",
+  "title": "Restaurant Playa la Arena - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/restaurant-playa-paraiso/",
+  "slug": "restaurant-playa-paraiso",
+  "title": "Restaurant Playa Paraíso - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/restaurant-santa-cruz/",
+  "slug": "restaurant-santa-cruz",
+  "title": "Restaurant Santa Cruz - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/restaurant-torviscas-playa/",
+  "slug": "restaurant-torviscas-playa",
+  "title": "Restaurant Torviscas Playa - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/restaurants/",
+  "slug": "restaurants",
+  "title": "Restaurants - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/ru/menu-ru/",
+  "slug": "ru__menu-ru",
+  "title": "Меню еды - Bombay Babu Restaurants",
+  "lang": "ru-RU"
+ },
+ {
+  "route": "/ru/меню-напитков/",
+  "slug": "ru__меню-напитков",
+  "title": "МЕНЮ НАПИТКОВ - Bombay Babu Restaurants",
+  "lang": "ru-RU"
+ },
+ {
+  "route": "/sitemap/",
+  "slug": "sitemap",
+  "title": "Sitemap - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/special-menu-explorer/",
+  "slug": "special-menu-explorer",
+  "title": "Special Menu Explorer - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/stop-sms/",
+  "slug": "stop-sms",
+  "title": "STOP SMS - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/sv/dryckmeny/",
+  "slug": "sv__dryckmeny",
+  "title": "DRYCKMENY - Bombay Babu Restaurants",
+  "lang": "sv-SE"
+ },
+ {
+  "route": "/sv/mat-meny/",
+  "slug": "sv__mat-meny",
+  "title": "MAT MENY - Bombay Babu Restaurants",
+  "lang": "sv-SE"
+ },
+ {
+  "route": "/terms-and-conditions/",
+  "slug": "terms-and-conditions",
+  "title": "Terms and Conditions - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/thank-you-for-your-booking-2/",
+  "slug": "thank-you-for-your-booking-2",
+  "title": "Thank you for your booking - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/thank-you-for-your-booking/",
+  "slug": "thank-you-for-your-booking",
+  "title": "Thank you for your booking - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/tour/",
+  "slug": "tour",
+  "title": "Tour - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/vegan-menu/",
+  "slug": "vegan-menu",
+  "title": "Vegan Menu - Bombay Babu Restaurants",
+  "lang": "en-US"
+ },
+ {
+  "route": "/vouchers/",
+  "slug": "vouchers",
+  "title": "Vouchers - Bombay Babu Restaurants",
+  "lang": "en-US"
+ }
+]
