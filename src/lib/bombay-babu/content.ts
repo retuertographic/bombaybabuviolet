@@ -3,15 +3,16 @@ import path from "node:path";
 import { cache } from "react";
 import indexJson from "@/content/bombay-babu/index.json";
 import globalCss from "@/content/bombay-babu/global-css.json";
+import { prefixContent, withBase } from "./base-path";
 import type { ElementNode, PageIndexEntry, PageRecord } from "./types";
 
 const ROOT = path.join(process.cwd(), "src", "content", "bombay-babu");
 
 export const pageIndex = indexJson as PageIndexEntry[];
-export const globalStylesheets = globalCss as string[];
+export const globalStylesheets = (globalCss as string[]).map(withBase);
 
 async function readJson<T>(...parts: string[]): Promise<T> {
-  return JSON.parse(await readFile(path.join(ROOT, ...parts), "utf8")) as T;
+  return JSON.parse(prefixContent(await readFile(path.join(ROOT, ...parts), "utf8"))) as T;
 }
 
 /** Route ("/es/menu/") for a catch-all slug array. */

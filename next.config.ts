@@ -1,10 +1,15 @@
 import type { NextConfig } from "next";
 
+// GitHub Pages build: static export served from /<repo>/ (see .github/workflows/pages.yml).
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+const staticExport = process.env.STATIC_EXPORT === "1";
+
 const nextConfig: NextConfig = {
-  /* config options here */
-  output: "standalone",
+  output: staticExport ? "export" : "standalone",
+  basePath: basePath || undefined,
   // Source URLs all end in "/"; keep them identical.
   trailingSlash: true,
+  images: { unoptimized: staticExport },
 };
 
 export default nextConfig;

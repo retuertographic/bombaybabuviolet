@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { useCallback, useLayoutEffect, useRef, useState, type CSSProperties } from "react";
+import { withBase } from "@/lib/bombay-babu/base-path";
 import type { Attrs, MenuItem, NavMenuData } from "@/lib/bombay-babu/types";
 import { toProps } from "./attrs";
 
-const FLAG_DIR = "/sites/bombay-babu/wp-content/plugins/sitepress-multilingual-cms/res/flags";
+const FLAG_DIR = withBase("/sites/bombay-babu/wp-content/plugins/sitepress-multilingual-cms/res/flags");
 const LANG_NAMES: Record<string, string> = {
   en: "English",
   es: "Spanish",

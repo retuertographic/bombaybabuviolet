@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import { withBase } from "@/lib/bombay-babu/base-path";
 import { globalStylesheets } from "@/lib/bombay-babu/content";
 import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://bombay-babu.com"),
   title: "Bombay Babu Restaurants",
-  icons: { icon: "/sites/bombay-babu/favicon.png" },
+  icons: { icon: withBase("/sites/bombay-babu/favicon.png") },
 };
 
 // Body classes shared by every source page (theme, kit and plugin hooks the

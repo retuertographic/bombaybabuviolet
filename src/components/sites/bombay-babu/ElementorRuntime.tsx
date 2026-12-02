@@ -2,6 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
+import { stripBase } from "@/lib/bombay-babu/base-path";
 
 interface Props {
   route: string;
@@ -324,7 +325,7 @@ export function ElementorRuntime({ route, lang, bodyClass }: Props) {
       // client-side navigation for internal links rendered from HTML strings
       if (
         href.startsWith("/") &&
-        !href.startsWith("/sites/") &&
+        !stripBase(href).startsWith("/sites/") &&
         !a.target &&
         !e.defaultPrevented &&
         e.button === 0 &&
@@ -334,7 +335,7 @@ export function ElementorRuntime({ route, lang, bodyClass }: Props) {
       ) {
         e.preventDefault();
         closePopups();
-        router.push(href);
+        router.push(stripBase(href));
       }
     };
 
