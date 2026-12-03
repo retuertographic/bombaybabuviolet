@@ -24,7 +24,7 @@ jobs:
       # Served from the root of the custom domain below. For a project URL
       # (user.github.io/<repo>/) set this to /${{ github.event.repository.name }}.
       NEXT_PUBLIC_BASE_PATH: ""
-      CUSTOM_DOMAIN: bombaybabuviolet.retuertographicdesign.com
+      CUSTOM_DOMAIN: bombayviolet.retuertographicdesign.com
     steps:
       - name: Checkout
         uses: actions/checkout@v4
