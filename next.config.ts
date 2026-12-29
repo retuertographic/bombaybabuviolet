@@ -10,6 +10,8 @@ const nextConfig: NextConfig = {
   // Source URLs all end in "/"; keep them identical.
   trailingSlash: true,
   images: { unoptimized: staticExport },
+  // app/global-not-found.tsx: the root layout lives inside the catch-all segment (per-page <html lang>).
+  experimental: { globalNotFound: true },
 };
 
 export default nextConfig;

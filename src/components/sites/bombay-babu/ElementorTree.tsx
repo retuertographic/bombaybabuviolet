@@ -56,12 +56,50 @@ function Widget({ node, ctx }: { node: WidgetNode; ctx: TreeContext }) {
   );
 }
 
+interface SlideshowSettings {
+  background_background?: string;
+  background_slideshow_gallery?: { url: string }[];
+  background_slideshow_transition_duration?: number;
+}
+
+/**
+ * Elementor builds background slideshows in the browser; rendering the slides here lets the
+ * first image start loading with the HTML instead of after hydration (it is often the LCP).
+ * ElementorRuntime only animates them.
+ */
+function slideshow(el: ElementNode): ReactNode {
+  const raw = el.a["data-settings"];
+  if (typeof raw !== "string" || !raw.includes("background_slideshow_gallery")) return null;
+  let s: SlideshowSettings;
+  try {
+    s = JSON.parse(raw) as SlideshowSettings;
+  } catch {
+    return null;
+  }
+  const gallery = s.background_slideshow_gallery;
+  if (s.background_background !== "slideshow" || !gallery?.length) return null;
+  const duration = `${Number(s.background_slideshow_transition_duration ?? 500)}ms`;
+  return (
+    <div key="bb-slideshow" className="elementor-background-slideshow bb-slideshow" aria-hidden="true">
+      {gallery.map((g, i) => (
+        <div
+          key={g.url + i}
+          className="bb-slideshow__slide"
+          // later slides get their image when they are about to show (see ElementorRuntime)
+          data-bg={i === 0 ? undefined : g.url}
+          style={{ backgroundImage: i === 0 ? `url("${g.url}")` : undefined, opacity: i === 0 ? 1 : 0, transitionDuration: duration }}
+        />
+      ))}
+    </div>
+  );
+}
+
 function renderNode(node: TreeNode, ctx: TreeContext, key: number): ReactNode {
   if (typeof node === "string") return <Fragment key={key}>{node}</Fragment>;
   if (isWidget(node)) return <Widget key={key} node={node} ctx={ctx} />;
   const el = node as ElementNode;
   if (VOID.has(el.t)) return createElement(el.t, { ...toProps(el.a), key });
-  return createElement(el.t, { ...toProps(el.a), key }, ...el.c.map((c, i) => renderNode(c, ctx, i)));
+  return createElement(el.t, { ...toProps(el.a), key }, slideshow(el), ...el.c.map((c, i) => renderNode(c, ctx, i)));
 }
 
 /** Renders an extracted Elementor document (header, page, footer or popup). */

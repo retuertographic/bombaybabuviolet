@@ -98,14 +98,12 @@ function setupBackgroundVideo(root: HTMLElement) {
     if (s.background_background !== "video" || typeof s.background_video_link !== "string") return;
     const embed = el.querySelector<HTMLElement>(":scope > .elementor-background-video-container .elementor-background-video-embed");
     const id = youtubeId(s.background_video_link);
-    if (!embed || !id || embed.querySelector("iframe")) return;
-    const iframe = document.createElement("iframe");
-    iframe.className = "elementor-background-video-embed";
-    iframe.allow = "autoplay; encrypted-media";
-    iframe.title = "background video";
-    iframe.src = `https://www.youtube.com/embed/${id}?autoplay=1&mute=1&controls=0&loop=1&playlist=${id}&playsinline=1&rel=0&modestbranding=1`;
-    embed.replaceWith(iframe);
+    if (!embed || !id) return;
+    // Elementor hides the container on some devices (elementor-hidden-mobile): load nothing there.
+    if (getComputedStyle(embed.parentElement!).display === "none") return;
+    let iframe: HTMLIFrameElement | null = null;
     const size = () => {
+      if (!iframe) return;
       const container = iframe.parentElement!;
       const w = container.offsetWidth;
       const h = container.offsetHeight;
@@ -114,42 +112,67 @@ function setupBackgroundVideo(root: HTMLElement) {
       iframe.style.width = `${width}px`;
       iframe.style.height = `${width / ratio}px`;
     };
-    size();
+    // The YouTube player is ~1 MB of script: start it only after the page has loaded
+    // and once the section is near the viewport.
+    const start = () => {
+      if (iframe) return;
+      iframe = document.createElement("iframe");
+      iframe.className = "elementor-background-video-embed";
+      iframe.allow = "autoplay; encrypted-media";
+      iframe.title = "background video";
+      iframe.tabIndex = -1;
+      iframe.setAttribute("aria-hidden", "true");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&mute=1&controls=0&loop=1&playlist=${id}&playsinline=1&rel=0&modestbranding=1`;
+      embed.replaceWith(iframe);
+      size();
+    };
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (!entries.some((e) => e.isIntersecting)) return;
+        io.disconnect();
+        const go = () => setTimeout(start, 1500);
+        if (document.readyState === "complete") go();
+        else window.addEventListener("load", go, { once: true });
+      },
+      { rootMargin: "200px 0px" },
+    );
+    io.observe(el);
     window.addEventListener("resize", size);
-    cleanups.push(() => window.removeEventListener("resize", size));
+    cleanups.push(() => {
+      io.disconnect();
+      window.removeEventListener("resize", size);
+    });
   });
   return () => cleanups.forEach((c) => c());
 }
 
-/* ---------- background slideshow ---------- */
+/* ---------- background slideshow (slides are server-rendered by ElementorTree) ---------- */
 function setupSlideshows(root: HTMLElement) {
   const timers: number[] = [];
   root.querySelectorAll<HTMLElement>("[data-settings]").forEach((el) => {
+    const wrap = el.querySelector<HTMLElement>(":scope > .bb-slideshow");
+    if (!wrap) return;
+    const slides = Array.from(wrap.querySelectorAll<HTMLElement>(".bb-slideshow__slide"));
+    if (slides.length < 2) return;
     const s = settingsOf(el);
-    const gallery = s.background_slideshow_gallery as { url: string }[] | undefined;
-    if (s.background_background !== "slideshow" || !gallery?.length) return;
-    if (el.querySelector(":scope > .elementor-background-slideshow")) return;
-    const wrap = document.createElement("div");
-    wrap.className = "elementor-background-slideshow bb-slideshow";
-    const slides = gallery.map((g, i) => {
-      const slide = document.createElement("div");
-      slide.className = "bb-slideshow__slide";
-      slide.style.backgroundImage = `url("${g.url}")`;
-      slide.style.opacity = i === 0 ? "1" : "0";
-      slide.style.transitionDuration = `${Number(s.background_slideshow_transition_duration ?? 500)}ms`;
-      wrap.appendChild(slide);
-      return slide;
-    });
-    el.prepend(wrap);
-    if (slides.length > 1) {
-      let current = 0;
-      const timer = window.setInterval(() => {
-        slides[current].style.opacity = "0";
-        current = (current + 1) % slides.length;
-        slides[current].style.opacity = "1";
-      }, Number(s.background_slideshow_slide_duration ?? 5000));
-      timers.push(timer);
-    }
+    const load = (slide: HTMLElement) => {
+      if (slide.dataset.bg) {
+        slide.style.backgroundImage = `url("${slide.dataset.bg}")`;
+        delete slide.dataset.bg;
+      }
+    };
+    let current = 0;
+    const duration = Number(s.background_slideshow_slide_duration ?? 5000);
+    // fetch the next image ahead of its turn, never during the initial load
+    window.setTimeout(() => load(slides[1]), Math.min(duration / 2, 2500));
+    const timer = window.setInterval(() => {
+      slides[current].style.opacity = "0";
+      current = (current + 1) % slides.length;
+      load(slides[current]);
+      slides[current].style.opacity = "1";
+      load(slides[(current + 1) % slides.length]);
+    }, duration);
+    timers.push(timer);
   });
   return () => timers.forEach((t) => clearInterval(t));
 }

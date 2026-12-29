@@ -225,3 +225,311 @@
 .elementor-popup-modal [data-elementor-type="popup"]:not(.elementor-edit-area) {
   display: block;
 }
+
+/* ---- 404 page ---- */
+.bb-404 {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 72px 24px 88px;
+  text-align: center;
+  font-family: "Lato", sans-serif;
+  color: #fff;
+}
+.bb-404__code {
+  margin: 0;
+  font-size: clamp(88px, 22vw, 160px);
+  font-weight: 900;
+  line-height: 1;
+  color: #ff5c9d;
+}
+.bb-404__title {
+  margin: 8px 0 16px;
+  font-size: clamp(28px, 5vw, 40px);
+  font-weight: 700;
+}
+.bb-404__text {
+  margin: 0 0 32px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.bb-404__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+.bb-404__links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 999px;
+  background: #c20052;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+.bb-404__links a:hover,
+.bb-404__links a:focus-visible {
+  background: #8e003c;
+}
+.bb-404__places {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 16px;
+  line-height: 2.2;
+}
+.bb-404__places a {
+  color: #ffc2dc;
+}
+
+/* ---- contact shortcuts (FloatingActions) ---- */
+body .bb-wa-btn {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 9990;
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #1f8f4e;
+  color: #fff;
+  box-shadow: 0 6px 20px rgb(0 0 0 / 0.25);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+body .bb-wa-btn:hover,
+body .bb-wa-btn:focus-visible {
+  transform: scale(1.06);
+  background: #1a7a43;
+  color: #fff;
+}
+body.bb-chat-on .bb-wa-btn {
+  bottom: 100px;
+}
+body .bb-wa-box {
+  position: fixed;
+  right: 24px;
+  bottom: 96px;
+  z-index: 9991;
+  width: min(340px, calc(100vw - 24px));
+  max-height: calc(100vh - 140px);
+  overflow: auto;
+  border-radius: 14px;
+  background: #fff;
+  color: #1b1e20;
+  box-shadow: 0 12px 40px rgb(0 0 0 / 0.28);
+  font-family: "Lato", sans-serif;
+}
+body.bb-chat-on .bb-wa-box {
+  bottom: 172px;
+}
+body .bb-wa-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 16px 12px 12px 18px;
+  background: #69104b;
+  color: #fff;
+}
+body .bb-wa-head p {
+  flex: 1;
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+body .bb-wa-close {
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+body .bb-wa-close:hover,
+body .bb-wa-close:focus-visible {
+  background: rgb(255 255 255 / 0.15);
+  color: #fff;
+}
+body .bb-wa-box ul {
+  margin: 0;
+  padding: 6px 0;
+  list-style: none;
+}
+body .bb-wa-contact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 6px 18px;
+  color: #1b1e20;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+body .bb-wa-contact svg {
+  flex: none;
+  color: #1f8f4e;
+}
+body .bb-wa-contact--call svg {
+  color: #69104b;
+}
+body .bb-wa-contact span {
+  flex: 1;
+}
+body .bb-wa-contact small {
+  font-size: 14px;
+  font-weight: 400;
+  color: #4a4a4a;
+  white-space: nowrap;
+}
+body .bb-wa-contact:hover,
+body .bb-wa-contact:focus-visible {
+  background: #f6eef3;
+  color: #1b1e20;
+}
+body .bb-mbar {
+  display: none;
+}
+@media (max-width: 767px) {
+body .bb-wa-btn {
+    display: none;
+  }
+body .bb-mbar {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 9990;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    height: calc(60px + env(safe-area-inset-bottom));
+    padding-bottom: env(safe-area-inset-bottom);
+    background: #fff;
+    box-shadow: 0 -2px 12px rgb(0 0 0 / 0.18);
+    font-family: "Lato", sans-serif;
+  }
+body .bb-mbar a,
+body .bb-mbar button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 0;
+    height: 60px;
+    padding: 0 6px;
+    border: 0;
+    border-radius: 0;
+    background: #fff;
+    color: #69104b;
+    font: 700 15px/1 "Lato", sans-serif;
+    text-decoration: none;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+body .bb-mbar .bb-mbar-book {
+    background: #c20052;
+    color: #fff;
+  }
+body .bb-mbar .bb-mbar-wa {
+    background: #1f8f4e;
+    color: #fff;
+  }
+body {
+    padding-bottom: calc(60px + env(safe-area-inset-bottom));
+  }
+body .bb-wa-box,
+body.bb-chat-on .bb-wa-box {
+    right: 12px;
+    bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+#cookie-law-info-bar.bb-cookie-bar {
+    bottom: calc(75px + env(safe-area-inset-bottom));
+  }
+}
+
+/* ---- skip link ---- */
+.bb-skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 10001;
+  padding: 12px 20px;
+  border-radius: 6px;
+  background: #69104b;
+  color: #fff;
+  font: 700 16px/1 "Lato", sans-serif;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+.bb-skip-link:focus {
+  transform: none;
+  color: #fff;
+  outline: 3px solid #f2b705;
+}
+
+/* ---- contrast fixes (WCAG AA) on text the source left below 4.5:1 ---- */
+a[href="https://retuertographicdesign.com/"] {
+  color: #ff9ccc !important;
+}
+
+/* cookie settings modal: the plugin's legacy CSS hides it with scale(0) until its JS animates it */
+#cliSettingsPopup.cli-modal.cli-show {
+  transform: none;
+}
+
+/* ---- mobile view fixes: readable text (≥12px) and touch targets (≥40px) ---- */
+@media (max-width: 767px) {
+  body .hero-reserve-badge span {
+    font-size: 12px;
+    line-height: 1.1;
+  }
+  body .hero .find-us-label,
+  body .find-us-label,
+  body .card .tag,
+  body .bb-location-zone,
+  body .bb-location-status,
+  body .bb-action-call,
+  body .bb-action-map {
+    font-size: 12px;
+  }
+  body .card .subtitle {
+    font-size: 13px;
+  }
+  /* bigger hit area without moving anything: padding offset by an equal negative margin */
+  body .bb-action-whatsapp {
+    padding: 13px;
+    margin: -13px;
+  }
+  body .bb-action-call,
+  body .bb-action-map {
+    padding: 12px 6px;
+    margin: -12px -6px;
+  }
+  body a.elementor-icon.elementor-animation-pulse {
+    padding: 4px;
+    margin: -4px;
+  }
+  body #elementor-menu-cart__toggle_button {
+    min-height: 40px;
+    min-width: 44px;
+    justify-content: center;
+  }
+  body a.elementor-icon.elementor-social-icon {
+    --icon-padding: 8px !important;
+    margin: -8px;
+  }
+  body a.elementor-icon[href^="tel:"] {
+    padding: 8px;
+    margin: -8px;
+  }
+}

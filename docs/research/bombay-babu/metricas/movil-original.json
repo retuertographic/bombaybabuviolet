@@ -1,0 +1,456 @@
+{
+ "/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [
+   [
+    "span",
+    "9.5px",
+    "BOOKNOW"
+   ],
+   [
+    "div.find-us-label",
+    "10.5px",
+    "BOOK NOW"
+   ],
+   [
+    "div.tag",
+    "9.5px",
+    "EARLY BIRD MENU"
+   ],
+   [
+    "div.subtitle",
+    "11.5px",
+    "A great-value dining experience."
+   ],
+   [
+    "div.tag",
+    "9.5px",
+    "2X1 PIRATE BEERS"
+   ],
+   [
+    "div.subtitle",
+    "11.5px",
+    "A relaxed offer to kick off the evening."
+   ],
+   [
+    "div.tag",
+    "9.5px",
+    "GROUP MENUS"
+   ],
+   [
+    "div.subtitle",
+    "11.5px",
+    "Perfect for celebrations and gatherings."
+   ],
+   [
+    "div.tag",
+    "9.5px",
+    "OUR FOOD"
+   ],
+   [
+    "div.subtitle",
+    "11.5px",
+    "Colourful dishes with Mogul influences."
+   ]
+  ],
+  "taps": [
+   [
+    "#elementor-menu-cart__toggle_button",
+    "35×25",
+    "0,00 €\n\t\t\t\t\n\t\t\t\t\t0\n\t\t\t\t\t\t\t\t\t\tC"
+   ],
+   [
+    "a.elementor-icon.elementor-animation-pulse",
+    "35×35",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.elementor-icon.elementor-social-icon",
+    "25×25",
+    "Facebook-f"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#"
+  ]
+ },
+ "/daily-menu/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Las Chafiras"
+   ],
+   [
+    "a.bb-action-call",
+    "10px",
+    "922 196 025"
+   ],
+   [
+    "a.bb-action-map",
+    "10px",
+    "Map"
+   ],
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Costa Adeje"
+   ],
+   [
+    "a.bb-action-call",
+    "10px",
+    "922 719 463"
+   ],
+   [
+    "a.bb-action-map",
+    "10px",
+    "Map"
+   ],
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Costa Adeje"
+   ],
+   [
+    "a.bb-action-call",
+    "10px",
+    "922 723 514"
+   ],
+   [
+    "a.bb-action-map",
+    "10px",
+    "Map"
+   ],
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Costa Adeje"
+   ]
+  ],
+  "taps": [
+   [
+    "#elementor-menu-cart__toggle_button",
+    "35×25",
+    "0,00 €\n\t\t\t\t\n\t\t\t\t\t0\n\t\t\t\t\t\t\t\t\t\tC"
+   ],
+   [
+    "a.elementor-icon.elementor-animation-pulse",
+    "35×35",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.elementor-icon.elementor-social-icon",
+    "25×25",
+    "Facebook-f"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#"
+  ]
+ },
+ "/reservations/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Las Chafiras"
+   ],
+   [
+    "a.bb-action-call",
+    "10px",
+    "922 196 025"
+   ],
+   [
+    "a.bb-action-map",
+    "10px",
+    "Map"
+   ],
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Costa Adeje"
+   ],
+   [
+    "a.bb-action-call",
+    "10px",
+    "922 719 463"
+   ],
+   [
+    "a.bb-action-map",
+    "10px",
+    "Map"
+   ],
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Costa Adeje"
+   ],
+   [
+    "a.bb-action-call",
+    "10px",
+    "922 723 514"
+   ],
+   [
+    "a.bb-action-map",
+    "10px",
+    "Map"
+   ],
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Costa Adeje"
+   ]
+  ],
+  "taps": [
+   [
+    "#elementor-menu-cart__toggle_button",
+    "35×25",
+    "0,00 €\n\t\t\t\t\n\t\t\t\t\t0\n\t\t\t\t\t\t\t\t\t\tC"
+   ],
+   [
+    "a.elementor-icon.elementor-animation-pulse",
+    "35×35",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.elementor-icon.elementor-social-icon",
+    "25×25",
+    "Facebook-f"
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#"
+  ]
+ },
+ "/restaurant-playa-paraiso/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Las Chafiras"
+   ],
+   [
+    "a.bb-action-call",
+    "10px",
+    "922 196 025"
+   ],
+   [
+    "a.bb-action-map",
+    "10px",
+    "Map"
+   ],
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Costa Adeje"
+   ],
+   [
+    "a.bb-action-call",
+    "10px",
+    "922 719 463"
+   ],
+   [
+    "a.bb-action-map",
+    "10px",
+    "Map"
+   ],
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Costa Adeje"
+   ],
+   [
+    "a.bb-action-call",
+    "10px",
+    "922 723 514"
+   ],
+   [
+    "a.bb-action-map",
+    "10px",
+    "Map"
+   ],
+   [
+    "span.bb-location-zone",
+    "11px",
+    "Costa Adeje"
+   ]
+  ],
+  "taps": [
+   [
+    "#elementor-menu-cart__toggle_button",
+    "35×25",
+    "0,00 €\n\t\t\t\t\n\t\t\t\t\t0\n\t\t\t\t\t\t\t\t\t\tC"
+   ],
+   [
+    "a.elementor-icon",
+    "25×25",
+    ""
+   ],
+   [
+    "a.elementor-icon.elementor-animation-pulse",
+    "35×35",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ],
+   [
+    "a.bb-action-whatsapp",
+    "14×14",
+    ""
+   ]
+  ],
+  "noAlt": [],
+  "badLinks": [
+   "#",
+   "tel:922776290",
+   "tel:922776290"
+  ]
+ }
+}

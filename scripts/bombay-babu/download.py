@@ -92,12 +92,12 @@ os.makedirs(font_dir, exist_ok=True)
 out_css = []
 for fam in families:
     api = f"https://fonts.googleapis.com/css2?family={fam}:ital,wght@" + ";".join(
-        f"{i},{w}" for i in (0, 1) for w in range(100, 1000, 100)) + "&display=auto"
+        f"{i},{w}" for i in (0, 1) for w in range(100, 1000, 100)) + "&display=swap"
     r = subprocess.run(["curl", "-sSfL", "-A", UA, api], capture_output=True)
     css = r.stdout.decode()
     if r.returncode != 0 or "@font-face" not in css:
         # some families (e.g. Spectral SC, Aclonica) lack italic/all weights
-        api = f"https://fonts.googleapis.com/css?family={fam}:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=auto"
+        api = f"https://fonts.googleapis.com/css?family={fam}:100,100italic,200,200italic,300,300italic,400,400italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic&display=swap"
         css = subprocess.run(["curl", "-sSfL", "-A", UA, api], capture_output=True).stdout.decode()
 
     def repl(m):
@@ -107,7 +107,11 @@ for fam in families:
         return f"url(/sites/bombay-babu/fonts/{name})"
 
     out_css.append(re.sub(r"url\((https://fonts\.gstatic\.com/[^)]+)\)", repl, css))
-open(os.path.join(font_dir, "fonts.css"), "w").write("\n".join(out_css))
+# keep only the scripts the site's languages need, and show fallback text while fonts load
+blocks = re.findall(r"(/\* ([a-z-]+) \*/\s*@font-face \{.*?\})", "\n".join(out_css), re.S)
+kept = [b.replace("font-style", "font-display: swap;\n  font-style", 1) for b, sub in blocks
+        if sub in ("latin", "latin-ext", "cyrillic", "cyrillic-ext")]
+open(os.path.join(font_dir, "fonts.css"), "w").write("\n".join(kept) + "\n")
 print("font families", list(families))
 
 # 4. ordered global stylesheet list for the layout

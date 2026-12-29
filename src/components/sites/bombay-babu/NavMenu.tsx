@@ -80,7 +80,7 @@ function ItemLink({
   );
   if (isInternal(item.href)) {
     return (
-      <Link href={item.href} className={className} aria-current={active ? "page" : undefined} target={item.target}>
+      <Link href={item.href} prefetch={false} className={className} aria-current={active ? "page" : undefined} target={item.target}>
         {content}
       </Link>
     );
@@ -223,7 +223,7 @@ export function NavMenu({ attrs, menu, route, lang, alternates }: Props) {
   return (
     <div {...toProps(attrs, { className: widgetClass })} ref={rootRef}>
       <div className="elementor-widget-container">
-        <nav aria-label="Menu" className={menu.navClass}>
+        <nav aria-label={menu.languageSwitcher ? "Main menu" : "Footer menu"} className={menu.navClass}>
           <ul className="elementor-nav-menu">
             <MenuList items={items} route={route} sub={false} langIndex={langIndex} dropdown={false} open={desktopOpen} toggle={mkToggle(setDesktopOpen)} path="" />
           </ul>
@@ -243,7 +243,7 @@ export function NavMenu({ attrs, menu, route, lang, alternates }: Props) {
               <i aria-hidden="true" role="presentation" className="elementor-menu-toggle__icon--open eicon-menu-bar" />
               <i aria-hidden="true" role="presentation" className="elementor-menu-toggle__icon--close eicon-close" />
             </div>
-            <nav className="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden={!expanded} style={dropStyle}>
+            <nav aria-label="Mobile menu" className="elementor-nav-menu--dropdown elementor-nav-menu__container" aria-hidden={!expanded} style={dropStyle}>
               <ul className="elementor-nav-menu">
                 <MenuList items={items} route={route} sub={false} langIndex={langIndex} dropdown open={mobileOpen} toggle={mkToggle(setMobileOpen)} path="" />
               </ul>
