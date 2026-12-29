@@ -161,3 +161,31 @@ WooCommerce product/voucher pages. Links to those keep pointing at bombay-babu.c
 - Popup contents that showed raw `[contact-form-7 ...]` shortcodes on the source show them here too.
 
 Comparison screenshots: `docs/design-references/bombay-babu/` (source left, clone right in each pair).
+
+## Optimization and report (December 2026)
+
+| Step | Command / file |
+| --- | --- |
+| WebP images + `image-sizes.json` (width/height, lazy loading) | `node scripts/bombay-babu/optimize-images.mjs` |
+| Merged + purged global CSS (`site.css`) and one CSS file per page (`page-css/`) | `node scripts/bombay-babu/build-css.mjs` |
+| SEO: canonical, Open Graph, schema.org, robots, sitemap, llms.txt | `src/lib/bombay-babu/{site,seo}.ts`, `src/app/{robots,sitemap}.ts`, `src/app/llms.txt/route.ts` |
+| WhatsApp button + mobile bar | `src/components/sites/bombay-babu/FloatingActions.tsx` |
+| GDPR consent (scripts only after opt-in) | `CookieBanner.tsx`, `consent.ts` |
+| 404 page | `src/app/global-not-found.tsx` |
+
+Measurements (`metricas/`) use the `web-relanzamiento-rgd` skill scripts, same day, 3 passes:
+
+```bash
+PAGES="/,/daily-menu/,/reservations/,/restaurant-playa-paraiso/" node <skill>/scripts/measure.cjs https://bombayviolet.retuertographicdesign.com metricas/optimizada 3
+PAGES="..." node <skill>/scripts/axe-audit.cjs https://bombayviolet.retuertographicdesign.com metricas/axe-optimizada.json
+PAGES="..." node <skill>/scripts/mobile-check.cjs https://bombayviolet.retuertographicdesign.com metricas/movil-optimizada.json
+```
+
+Regenerate the report (PDF + PPTX for Google Slides) from `informe/informe.json`:
+
+```bash
+cd docs/research/bombay-babu/informe
+python3 <skill>/scripts/build_report.py informe.json
+node <skill>/scripts/export_report.cjs informe.html Informe-web-Bombay-Babu.pdf png
+python3 <skill>/scripts/build_slides.py informe.json
+```

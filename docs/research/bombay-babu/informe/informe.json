@@ -1,0 +1,304 @@
+{
+  "cliente": {
+    "nombre": "Bombay Babu",
+    "dominio": "bombay-babu.com",
+    "logo": "assets/cliente-logo.png"
+  },
+  "fecha": "Diciembre 2026",
+  "titulo": [
+    "De la web actual",
+    "a la nueva Bombay Babu"
+  ],
+  "lead": "Tres estados en un mismo informe: cómo está hoy bombay-babu.com, cómo queda después de optimizarla y qué funciones nuevas se han incorporado para que reservar y contactar sea más fácil.",
+  "estados_portada": [
+    "bombay-babu.com · 83 páginas",
+    "velocidad, SEO, accesibilidad, móvil",
+    "WhatsApp, barra móvil, cookies, 404"
+  ],
+  "portada": {
+    "escritorio": "assets/nuevo-inicio-desk.jpg",
+    "url": "Bombay Babu · /",
+    "movil": "assets/nov-barra-mob.jpg"
+  },
+  "resumen": {
+    "titulo": "Tres estados de una misma web",
+    "intro": "La web actual tiene una imagen cuidada, pero carga más de 200 archivos por página y en móvil tarda entre 3,9 y 9,3 s en mostrar el contenido. La nueva versión <b>mantiene el mismo diseño y las 83 páginas en 8 idiomas</b>, carga varias veces más rápido y añade atajos para <b>reservar, llamar o escribir por WhatsApp</b> a cada restaurante.",
+    "actual": [
+      "83 páginas en 8 idiomas; 216–251 archivos por página.",
+      "En móvil el contenido principal tarda 3,9–9,3 s.",
+      "15–20 cookies instaladas antes de que el visitante decida.",
+      "11–12 incidencias de accesibilidad por página.",
+      "71 de 83 páginas sin descripción para Google."
+    ],
+    "optimizada": [
+      "Mismo diseño, comprobado píxel a píxel en 18 capturas.",
+      "Contenido principal en móvil en 0,7–1,3 s.",
+      "Peso medio por página −63 % y 20–43 archivos.",
+      "Descripción, datos estructurados y llms.txt en todas las páginas.",
+      "0 incidencias de accesibilidad; sin saltos al cargar."
+    ],
+    "novedades": [
+      "Botón de WhatsApp con los 7 restaurantes y el mensaje escrito.",
+      "Barra fija en móvil: Reservar · Llamar · WhatsApp.",
+      "Cookies conformes al RGPD: nada se instala sin permiso.",
+      "Textos y botones a tamaño cómodo en móvil.",
+      "Página 404 propia y enlace «saltar al contenido»."
+    ],
+    "kpis": [
+      {
+        "valor": "7,8×",
+        "texto": "más rápida en móvil en mostrar el contenido principal (media de 4 páginas)"
+      },
+      {
+        "valor": "−63 %",
+        "texto": "de peso medio por página en escritorio (4,88 MB → 1,82 MB)"
+      },
+      {
+        "valor": "20 → 0",
+        "texto": "cookies instaladas antes de que el visitante acepte",
+        "novedad": true
+      },
+      {
+        "valor": "1 toque",
+        "texto": "para reservar, llamar o escribir por WhatsApp desde el móvil",
+        "novedad": true
+      }
+    ],
+    "nota_medicion": "Mediciones de laboratorio con Chromium el 29 de diciembre de 2026 sobre la web actual y la nueva ya publicada: escritorio 1440×900 y móvil 390×844 con red 4G (150 ms, 10 Mbit/s) y CPU ×4 más lenta; mediana de tres pases. Accesibilidad con axe-core (WCAG 2.1 AA)."
+  },
+  "comparativas": [
+    {
+      "titulo": "Técnica: velocidad, buscadores y accesibilidad",
+      "filas": [
+        [
+          "Velocidad en móvil (LCP: tiempo hasta ver el contenido principal)",
+          "3,9–9,3 s; tres de las cuatro páginas por encima de 7 s",
+          "0,7–1,3 s en las cuatro páginas medidas",
+          "—"
+        ],
+        [
+          "Peso y archivos por página",
+          "3,8–7,1 MB y 227–251 archivos en escritorio",
+          "1,2–2,3 MB y 27–43 archivos",
+          "—"
+        ],
+        [
+          "Estabilidad al cargar (CLS)",
+          "0,05–0,06 en escritorio: el contenido se mueve",
+          "0–0,001 en todas las páginas",
+          "—"
+        ],
+        [
+          "Imágenes",
+          "JPEG y PNG a tamaño completo, sin medidas",
+          "WebP a su tamaño, con hueco reservado y carga diferida; 16 MB menos en total",
+          "—"
+        ],
+        [
+          "Estilos",
+          "80 hojas de estilo en cada página (1,39 MB)",
+          "Una sola hoja con lo que se usa (243 KB)",
+          "—"
+        ],
+        [
+          "Buscadores (SEO)",
+          "71 de 83 páginas sin descripción",
+          "Descripción en las 83, canonical, Open Graph, hreflang y sitemap con idiomas",
+          "Ficha de cada restaurante con dirección y teléfono (Restaurant) y llms.txt para asistentes de IA"
+        ],
+        [
+          "Accesibilidad (axe-core)",
+          "11–12 incidencias por página: logo sin nombre, contraste, menús repetidos",
+          "0 incidencias",
+          "Enlace «saltar al contenido» y 404 accesible"
+        ],
+        [
+          "Teléfonos",
+          "Enlaces como tel:922…, que fallan desde móviles extranjeros",
+          "Todos con prefijo +34",
+          "Lista de los 8 teléfonos a un toque"
+        ]
+      ]
+    },
+    {
+      "titulo": "Negocio: reservas, contacto y confianza",
+      "filas": [
+        [
+          "Contactar por WhatsApp",
+          "Iconos de 14 px en el pie de página",
+          "Zona táctil de 40 px",
+          "Botón flotante con los 7 restaurantes y el mensaje de reserva ya escrito"
+        ],
+        [
+          "Reservar desde el móvil",
+          "Hay que abrir el menú y buscar",
+          "—",
+          "Barra fija con Reservar · Llamar · WhatsApp en todas las páginas"
+        ],
+        [
+          "Formularios",
+          "Envío a la web por correo",
+          "—",
+          "Envío por WhatsApp al restaurante elegido, con los datos ya escritos"
+        ],
+        [
+          "Cookies",
+          "15–20 cookies (Google, Meta, YouTube) antes de aceptar; el chat tapa los botones",
+          "Ninguna antes de decidir; vídeo de fondo sin cookies",
+          "Aceptar, Rechazar o elegir por categorías, en español e inglés"
+        ],
+        [
+          "Vista móvil",
+          "Textos de 9,5–11,5 px y botones de 14–35 px",
+          "Textos de 12 px o más y botones de 40 px o más",
+          "—"
+        ]
+      ],
+      "nota": "«—» indica que en ese estado no hay cambio respecto al anterior."
+    }
+  ],
+  "metricas": {
+    "original": "../metricas/original.json",
+    "optimizada": "../metricas/optimizada.json",
+    "paginas": [
+      {
+        "nombre": "Inicio",
+        "ruta_original": "/",
+        "ruta_nueva": "/"
+      },
+      {
+        "nombre": "Menú del día",
+        "ruta_original": "/daily-menu/",
+        "ruta_nueva": "/daily-menu/"
+      },
+      {
+        "nombre": "Reservas",
+        "ruta_original": "/reservations/",
+        "ruta_nueva": "/reservations/"
+      },
+      {
+        "nombre": "Playa Paraíso",
+        "ruta_original": "/restaurant-playa-paraiso/",
+        "ruta_nueva": "/restaurant-playa-paraiso/"
+      }
+    ],
+    "tarjetas": [
+      {
+        "titulo": "Lo primero, primero",
+        "texto": "La foto de portada se pide antes que nada y el resto de imágenes espera a que el visitante baje."
+      },
+      {
+        "titulo": "Solo lo que se usa",
+        "texto": "De 80 hojas de estilo a una; el menú ya no descarga todas las páginas por adelantado."
+      },
+      {
+        "titulo": "Terceros con permiso",
+        "texto": "Google, Meta y el chat solo se cargan si el visitante acepta las cookies."
+      }
+    ]
+  },
+  "hallazgos": [
+    {
+      "img": "assets/c-hall-cookies.jpg",
+      "url": "bombay-babu.com",
+      "texto": "<b>Cookies antes de decidir.</b> Se instalan 15–20 cookies al entrar, y el chat tapa los botones Aceptar y Rechazar."
+    },
+    {
+      "img": "assets/c-hall-texto.jpg",
+      "url": "bombay-babu.com",
+      "texto": "<b>Texto de 9,5 px.</b> El sello «Book now» y las etiquetas de las tarjetas se leen con dificultad en el móvil."
+    },
+    {
+      "img": "assets/c-hall-tap.jpg",
+      "url": "bombay-babu.com",
+      "texto": "<b>Botones pequeños.</b> Carrito de 35×25 px e iconos de WhatsApp de 14 px, por debajo de los 40 px recomendados."
+    },
+    {
+      "img": "assets/c-hall-pie.jpg",
+      "url": "bombay-babu.com",
+      "texto": "<b>Contacto escondido.</b> Teléfonos y WhatsApp solo en el pie de página, tras desplazarse por toda la web."
+    }
+  ],
+  "novedades": [
+    {
+      "titulo": "WhatsApp y llamada a un toque",
+      "intro": "Cada restaurante tiene su propio WhatsApp. Ahora el visitante elige restaurante y el mensaje de reserva ya está escrito.",
+      "capturas": [
+        {
+          "img": "assets/nov-wa-desk.jpg",
+          "url": "Bombay Babu · /es/",
+          "texto": "<b>Botón flotante en escritorio.</b> Abre la lista de los 7 restaurantes con WhatsApp y el mensaje preparado."
+        },
+        {
+          "img": "assets/c-nov-movil.jpg",
+          "url": "Bombay Babu · /es/",
+          "texto": "<b>Barra fija en móvil.</b> Reservar, Llamar (los 8 teléfonos) y WhatsApp siempre a la vista."
+        }
+      ],
+      "destacado": {
+        "titulo": "Cómo llega el mensaje.",
+        "texto": "Al elegir, por ejemplo, Callao Salvaje, WhatsApp se abre con este texto listo para enviar:",
+        "mensaje": "¡Hola! Me gustaría reservar mesa en Bombay Babu Callao Salvaje."
+      }
+    },
+    {
+      "titulo": "Cookies conformes al RGPD",
+      "intro": "Hasta que el visitante decide no se instala ninguna cookie. Google Analytics, Meta Pixel y el chat de IA solo se cargan con su permiso.",
+      "capturas": [
+        {
+          "img": "assets/nov-cookies-desk.jpg",
+          "url": "Bombay Babu · /es/",
+          "texto": "<b>Aceptar, Rechazar o Configurar.</b> Mismo diseño que antes, ahora en el idioma de la página."
+        },
+        {
+          "img": "assets/nov-cookies-ajustes-desk.jpg",
+          "url": "Bombay Babu · /es/",
+          "texto": "<b>Por categorías.</b> Todas desactivadas por defecto; la elección se respeta en cada visita."
+        }
+      ],
+      "columnas": [
+        {
+          "titulo": "0 cookies al entrar",
+          "texto": "Antes: 15–20, de Google, Meta y YouTube."
+        },
+        {
+          "titulo": "Vídeo sin rastreo",
+          "texto": "El vídeo de portada usa el modo sin cookies de YouTube."
+        },
+        {
+          "titulo": "Se puede cambiar",
+          "texto": "El panel se vuelve a abrir desde los enlaces de cookies."
+        }
+      ]
+    },
+    {
+      "titulo": "Móvil más cómodo y página 404",
+      "capturas": [
+        {
+          "img": "assets/c-nov-pie.jpg",
+          "url": "Bombay Babu · /",
+          "texto": "<b>Textos y botones legibles.</b> Mínimo 12 px de texto y 40 px para tocar en todas las páginas medidas."
+        },
+        {
+          "img": "assets/nov-404-desk.jpg",
+          "url": "Bombay Babu · /pagina-inexistente/",
+          "texto": "<b>404 propia.</b> En dos idiomas, con accesos a carta, reservas, restaurantes y teléfonos."
+        }
+      ],
+      "columnas": [
+        {
+          "titulo": "0 problemas en móvil",
+          "texto": "Sin desbordes, textos pequeños ni botones diminutos."
+        },
+        {
+          "titulo": "Saltar al contenido",
+          "texto": "Quien navega con teclado llega al contenido de una pulsación."
+        },
+        {
+          "titulo": "Mismo diseño",
+          "texto": "Todo integrado con los colores y tipografías de la marca."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+ "/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [],
+  "taps": [],
+  "noAlt": [],
+  "badLinks": [
+   "#"
+  ]
+ },
+ "/daily-menu/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [],
+  "taps": [],
+  "noAlt": [],
+  "badLinks": [
+   "#"
+  ]
+ },
+ "/reservations/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [],
+  "taps": [],
+  "noAlt": [],
+  "badLinks": [
+   "#"
+  ]
+ },
+ "/restaurant-playa-paraiso/": {
+  "pageWidth": 390,
+  "viewport": 390,
+  "overflow": [],
+  "tiny": [],
+  "taps": [],
+  "noAlt": [],
+  "badLinks": [
+   "#"
+  ]
+ }
+}

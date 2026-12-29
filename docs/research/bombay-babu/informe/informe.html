@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web actual, después de optimizar y novedades · Web Bombay Babu · Retuerto Graphic Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+@page { size: A4; margin: 0; }
+:root { --acc:#0A0A0A; --acc-d:#0A0A0A; --ink:#0A0A0A; --ink2:#3F4247; --muted:#6B7079; --gray:#F3F3F4; --line:#E2E3E5; --orig:#B9BEC5; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #e9eaec; }
+body { font-family: "Figtree", system-ui, sans-serif; color: var(--ink2); font-size: 9.6pt; line-height: 1.5; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.page { position: relative; width: 210mm; height: 297mm; overflow: hidden; background: #fff; margin: 0 auto 10mm; page-break-after: always; break-after: page; }
+@media print { html, body { background: #fff; } .page { margin: 0; } }
+h1, h2, h3, h4, .kpi b { font-family: "Space Grotesk", sans-serif; color: var(--ink); font-weight: 600; }
+b, strong { color: var(--ink); font-weight: 600; }
+.eyebrow { font-family: "Figtree", sans-serif; font-weight: 600; font-size: 8pt; letter-spacing: .14em; text-transform: uppercase; color: var(--acc-d); margin-bottom: 2.5mm; }
+.eyebrow.mt { margin-top: 9mm; }
+h2 { font-size: 19pt; line-height: 1.2; margin-bottom: 4mm; }
+h3 { font-size: 11pt; margin-bottom: 2mm; }
+.intro { font-size: 10.5pt; color: var(--ink2); margin-bottom: 6mm; max-width: 160mm; }
+/* header / footer */
+.ph { position: absolute; top: 0; left: 0; right: 0; height: 20mm; padding: 0 18mm; display: flex; align-items: center; justify-content: space-between; border-bottom: 1.2mm solid var(--acc); }
+.ph img { height: 9mm; }
+.ph span { font-size: 8pt; color: var(--muted); letter-spacing: .02em; }
+.pc { position: absolute; top: 29mm; left: 18mm; right: 18mm; bottom: 20mm; }
+.pf { position: absolute; left: 18mm; right: 18mm; bottom: 8mm; display: flex; justify-content: space-between; align-items: center; border-top: .3mm solid var(--line); padding-top: 2.5mm; font-size: 7pt; color: var(--muted); }
+.pf b { font-family: "Space Grotesk"; font-size: 9pt; color: var(--ink); }
+/* cover */
+.cover-top { position: absolute; top: 18mm; left: 18mm; right: 18mm; display: flex; justify-content: space-between; align-items: flex-start; }
+.cover-logo { height: 15mm; }
+.cover-meta { text-align: right; font-size: 8.5pt; color: var(--muted); line-height: 1.4; }
+.cover-meta b { color: var(--ink); }
+.cover-title { position: absolute; top: 52mm; left: 18mm; right: 18mm; }
+.cover h1 { font-size: 34pt; line-height: 1.08; letter-spacing: -.01em; margin-bottom: 6mm; }
+.cover h1 span { color: var(--muted); }
+.lead { font-size: 11.5pt; line-height: 1.5; color: var(--ink2); max-width: 140mm; }
+.cover-shots { position: absolute; top: 132mm; left: 18mm; right: 18mm; height: 100mm; }
+.shot-desk { position: absolute; left: 0; top: 0; width: 150mm; border-radius: 2.5mm; overflow: hidden; box-shadow: 0 3mm 9mm rgba(0,0,0,.18); background: #fff; }
+.bar3 { height: 6mm; background: var(--gray); display: flex; align-items: center; gap: 1.4mm; padding: 0 3mm; }
+.bar3 i { width: 2mm; height: 2mm; border-radius: 50%; background: #c9cdd1; }
+.bar3 span { margin-left: 4mm; font-size: 6.5pt; color: var(--muted); background: #fff; border-radius: 1mm; padding: .4mm 3mm; }
+.shot-desk img { display: block; width: 100%; }
+.shot-mob { position: absolute; right: 2mm; top: 22mm; width: 38mm; height: 82mm; border: 1.6mm solid var(--ink); border-radius: 5mm; overflow: hidden; box-shadow: 0 3mm 9mm rgba(0,0,0,.25); background: #fff; }
+.shot-mob img { display: block; width: 100%; }
+.cover-bottom { position: absolute; left: 18mm; right: 18mm; bottom: 22mm; display: grid; grid-template-columns: 1fr 1fr; gap: 10mm; border-top: .3mm solid var(--line); padding-top: 6mm; }
+.cover-bottom small { display: block; font-size: 7.5pt; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 2.5mm; font-weight: 600; }
+.client-logo { height: 13mm; }
+.cover-bottom strong { display: block; font-family: "Space Grotesk"; font-size: 11pt; margin-bottom: 1mm; }
+.cover-bottom span { font-size: 8.5pt; color: var(--ink2); line-height: 1.5; }
+.cover-band { position: absolute; left: 0; right: 0; bottom: 0; height: 9mm; background: var(--acc); }
+/* kpis */
+.kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4mm; margin: 2mm 0 9mm; }
+.kpi { background: var(--gray); border-top: 1.2mm solid var(--acc); padding: 5mm 4mm 4.5mm; }
+.kpi b { display: block; font-size: 22pt; line-height: 1; margin-bottom: 2.5mm; }
+.kpi span { font-size: 8.3pt; line-height: 1.4; color: var(--ink2); display: block; }
+.cols2 { display: grid; grid-template-columns: 1.15fr 1fr; gap: 9mm; }
+ul.ticks { list-style: none; }
+ul.ticks li { position: relative; padding-left: 6mm; margin-bottom: 2.4mm; }
+ul.ticks li::before { content: ""; position: absolute; left: 0; top: 1.3mm; width: 3.2mm; height: 1.8mm; border-left: .6mm solid var(--acc-d); border-bottom: .6mm solid var(--acc-d); transform: rotate(-45deg); }
+.method { background: var(--gray); padding: 5mm; border-radius: 1mm; }
+.method p { margin-bottom: 2mm; }
+.method ul { padding-left: 4.5mm; margin-bottom: 2.5mm; }
+.method li { margin-bottom: 1mm; }
+.note { font-size: 8pt; color: var(--muted); }
+/* charts */
+.legend { display: flex; gap: 7mm; font-size: 8.5pt; color: var(--ink2); margin-bottom: 4mm; }
+.legend span { display: inline-flex; align-items: center; gap: 2mm; }
+.sw { display: inline-block; width: 6mm; height: 2.4mm; border-radius: .6mm; }
+.sw.o { background: var(--orig); } .sw.n { background: var(--acc-d); }
+.chart-title { font-family: "Figtree"; font-weight: 600; font-size: 9pt; color: var(--ink); margin: 3mm 0 2mm; }
+.chart { margin-bottom: 7mm; }
+.chart-plot { position: relative; padding: 0 0 7mm 38mm; }
+.chart-grid { position: absolute; left: 38mm; right: 0; top: 0; bottom: 0; }
+.chart-grid span { position: absolute; top: 0; bottom: 5mm; border-left: .2mm solid var(--line); }
+.chart-grid span i { position: absolute; bottom: -4.6mm; left: 0; transform: translateX(-50%); font-style: normal; font-size: 7pt; color: var(--muted); white-space: nowrap; }
+.chart-th { position: absolute; top: -1mm; bottom: 5mm; border-left: .35mm dashed #8a9099; }
+.chart-th b { position: absolute; top: -4.2mm; left: 1.2mm; font-size: 7pt; font-weight: 600; color: var(--muted); white-space: nowrap; }
+.chart-row { position: relative; display: flex; align-items: center; height: 10.5mm; margin-left: -38mm; }
+.chart-label { width: 38mm; padding-right: 3mm; font-size: 8.5pt; color: var(--ink2); line-height: 1.2; }
+.chart-label strong { display: block; font-size: 8.8pt; }
+.chart-bars { position: relative; flex: 1; height: 8.6mm; }
+.bar { position: absolute; left: 0; height: 3.1mm; border-radius: 0 1.1mm 1.1mm 0; }
+.bar.o { top: .6mm; background: var(--orig); }
+.bar.n { top: 4.6mm; background: var(--acc-d); }
+.val { position: absolute; top: .1mm; margin-left: 1.6mm; font-size: 7.4pt; color: var(--ink2); white-space: nowrap; line-height: 3.9mm; }
+.val.n { top: 4.1mm !important; font-weight: 700; color: var(--ink); }
+/* tables */
+table { width: 100%; border-collapse: collapse; }
+table.data { font-size: 8.2pt; margin-bottom: 2mm; }
+table.data thead th { background: var(--ink); color: #fff; font-weight: 600; text-align: left; padding: 2.2mm 2mm; font-size: 7.8pt; }
+table.data tbody th { text-align: left; font-weight: 600; color: var(--ink); padding: 2.1mm 2mm; white-space: nowrap; }
+table.data td { padding: 2.1mm 2mm; color: var(--muted); white-space: nowrap; }
+table.data td b { color: var(--ink); }
+table.data tbody tr:nth-child(odd) { background: var(--gray); }
+.tablenote { font-size: 7.6pt; color: var(--muted); margin-bottom: 7mm; }
+table.cmp { font-size: 8.6pt; }
+table.cmp thead th { text-align: left; font-family: "Figtree"; font-weight: 600; font-size: 7.8pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); padding: 0 2.5mm 2mm; border-bottom: .5mm solid var(--ink); }
+table.cmp thead th:last-child { color: var(--acc-d); }
+table.cmp tbody th { text-align: left; width: 31%; font-weight: 600; color: var(--ink); padding: 2.3mm 2.5mm; vertical-align: top; }
+table.cmp td { padding: 2.3mm 2.5mm; vertical-align: top; border-bottom: .25mm solid var(--line); }
+table.cmp tbody th { border-bottom: .25mm solid var(--line); }
+table.cmp td.o { color: var(--muted); width: 31%; }
+table.cmp td.n { color: var(--ink); font-weight: 600; position: relative; padding-left: 7mm; }
+table.cmp td.n::before { content: ""; position: absolute; left: 2.5mm; top: 3.4mm; width: 2.6mm; height: 1.4mm; border-left: .55mm solid var(--acc-d); border-bottom: .55mm solid var(--acc-d); transform: rotate(-45deg); }
+/* cards */
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; }
+.card { border: .3mm solid var(--line); border-top: 1mm solid var(--acc); padding: 4mm; }
+.card h3 { font-size: 10pt; margin-bottom: 1.5mm; }
+.card p { font-size: 8.3pt; line-height: 1.45; }
+/* steps */
+ol.steps { list-style: none; counter-reset: s; }
+ol.steps li { counter-increment: s; position: relative; padding: 0 0 3.2mm 11mm; }
+ol.steps li::before { content: counter(s); position: absolute; left: 0; top: -.4mm; width: 7mm; height: 7mm; border-radius: 50%; background: var(--acc); color: #fff; font-family: "Space Grotesk"; font-weight: 600; font-size: 9pt; display: flex; align-items: center; justify-content: center; }
+.sign { position: absolute; left: 0; right: 0; bottom: 4mm; display: flex; align-items: center; gap: 6mm; background: var(--gray); padding: 5mm 6mm; border-left: 1.2mm solid var(--acc); }
+.sign img { height: 12mm; }
+.sign strong { display: block; font-family: "Space Grotesk"; font-size: 10.5pt; }
+.sign span { display: block; font-size: 8.4pt; color: var(--ink2); }
+.shot-mob img { height: 100%; object-fit: cover; object-position: top; }
+.chart-row { height: 9.6mm; }
+.cover-shots { background: transparent; }
+
+/* ---- Edición "Situación, mejoras y novedades": tres estados ---- */
+:root { --s1:#9AA0A8; --s2:#0A0A0A; --s3:#E4572E; --s3-soft:#FDEEE8; }
+.eyebrow.mt { margin-top: 7mm; }
+.mt { margin-top: 6mm; }
+.mt2 { margin-top: 3mm; }
+/* portada */
+.cover-title { top: 46mm; }
+.cover h1 { font-size: 31pt; }
+.cover-states { position: absolute; top: 112mm; left: 18mm; right: 18mm; display: flex; align-items: stretch; gap: 3mm; }
+.cover-states .st { flex: 1; border-top: 1.2mm solid; padding: 2.5mm 3mm 0; }
+.cover-states .st i, .sh i, table.cmp3 thead i { display: inline-flex; align-items: center; justify-content: center; width: 5mm; height: 5mm; border-radius: 50%; color: #fff; font-style: normal; font-family: "Space Grotesk"; font-weight: 600; font-size: 7.5pt; margin-right: 1.8mm; vertical-align: middle; }
+.cover-states .st b { font-family: "Space Grotesk"; font-size: 10.5pt; }
+.cover-states .st span { display: block; font-size: 8pt; color: var(--muted); margin-top: .8mm; }
+.cover-states .arrow { align-self: center; font-size: 13pt; color: var(--muted); }
+.st.s1 { border-color: var(--s1); } .st.s1 i { background: var(--s1); }
+.st.s2 { border-color: var(--s2); } .st.s2 i { background: var(--s2); }
+.st.s3 { border-color: var(--s3); } .st.s3 i { background: var(--s3); }
+.cover-shots.nov { top: 134mm; height: 96mm; }
+.cover-shots.nov .shot-desk { width: 148mm; }
+.cover-shots.nov .shot-mob { top: 14mm; height: 80mm; }
+/* resumen */
+.states3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4mm; margin-bottom: 7mm; }
+.sc { border-top: 1.2mm solid; background: var(--gray); padding: 4mm 4mm 2mm; }
+.sc.s1 { border-color: var(--s1); } .sc.s2 { border-color: var(--s2); } .sc.s3 { border-color: var(--s3); background: var(--s3-soft); }
+.sh { font-family: "Space Grotesk"; font-weight: 600; font-size: 11pt; color: var(--ink); margin-bottom: 2.5mm; }
+.sc.s1 .sh i { background: var(--s1); } .sc.s2 .sh i { background: var(--s2); } .sc.s3 .sh i { background: var(--s3); }
+.sc ul { list-style: none; }
+.sc li { font-size: 8.4pt; line-height: 1.42; padding-left: 3.5mm; position: relative; margin-bottom: 1.8mm; }
+.sc li::before { content: ""; position: absolute; left: 0; top: 1.9mm; width: 1.3mm; height: 1.3mm; border-radius: 50%; background: currentColor; opacity: .5; }
+.sc.s3 li::before { background: var(--s3); opacity: 1; }
+.kpi.k3 { border-top-color: var(--s3); }
+/* tabla de tres estados */
+table.cmp3 { font-size: 8.2pt; table-layout: fixed; }
+table.cmp3 thead th { text-align: left; vertical-align: bottom; padding: 0 2.2mm 2.2mm; border-bottom: .5mm solid var(--ink); font-family: "Space Grotesk"; font-size: 9.5pt; font-weight: 600; color: var(--ink); }
+table.cmp3 thead th:first-child { width: 22%; }
+table.cmp3 thead th small { display: block; font-family: "Figtree"; font-weight: 400; font-size: 7.3pt; color: var(--muted); margin-top: .6mm; padding-left: 6.8mm; }
+table.cmp3 thead th.s1 i { background: var(--s1); } table.cmp3 thead th.s2 i { background: var(--s2); } table.cmp3 thead th.s3 i { background: var(--s3); }
+table.cmp3 thead th.s3 { color: var(--s3); }
+table.cmp3 tbody th { text-align: left; font-weight: 600; color: var(--ink); padding: 2.4mm 2.2mm; vertical-align: top; border-bottom: .25mm solid var(--line); }
+table.cmp3 td { padding: 2.4mm 2.2mm; vertical-align: top; border-bottom: .25mm solid var(--line); line-height: 1.4; }
+table.cmp3 td.s1 { color: var(--muted); }
+table.cmp3 td.s2 { color: var(--ink); font-weight: 600; }
+table.cmp3 td.s3 { background: var(--s3-soft); color: var(--ink); font-weight: 600; border-left: .7mm solid var(--s3); }
+/* tabla de páginas nuevas */
+table.data.nov thead th { background: var(--s3); }
+/* capturas */
+.shots2 { display: grid; grid-template-columns: 1fr 1fr; gap: 6mm 5mm; }
+.nshot { margin: 0; }
+.nshot .bar3 { border-radius: 1.6mm 1.6mm 0 0; border: .3mm solid var(--line); border-bottom: 0; }
+.nshot img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: .3mm solid var(--line); border-top: 0; border-radius: 0 0 1.6mm 1.6mm; }
+.nshot figcaption { font-size: 8.2pt; line-height: 1.42; margin-top: 2.2mm; color: var(--ink2); }
+.callout { margin-top: 7mm; background: var(--s3-soft); border-left: 1.2mm solid var(--s3); padding: 4mm 5mm; font-size: 8.8pt; line-height: 1.5; }
+.callout .msg { display: block; margin-top: 2mm; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 7.8pt; color: var(--ink); background: #fff; border-radius: 1mm; padding: 2.5mm 3mm; }
+.cols3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; }
+.cols3 h3 { font-size: 10pt; border-top: 1mm solid var(--s3); padding-top: 2mm; }
+.cols3 p { font-size: 8.4pt; line-height: 1.45; }
+</style></head><body>
+<section class="page cover">
+<div class="cover-top"><img class="cover-logo" src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><div class="cover-meta">Informe técnico y de producto<br><b>Diciembre 2026</b></div></div>
+<div class="cover-title">
+  <p class="eyebrow">Web actual · Después de optimizar · Novedades</p>
+  <h1>De la web actual<br><span>a la nueva Bombay Babu</span></h1>
+  <p class="lead">Tres estados en un mismo informe: cómo está hoy bombay-babu.com, cómo queda después de optimizarla y qué funciones nuevas se han incorporado para que reservar y contactar sea más fácil.</p>
+</div>
+<div class="cover-states"><div class="st s1"><i>1</i><b>Web actual</b><span>bombay-babu.com · 83 páginas</span></div><div class="arrow">→</div><div class="st s2"><i>2</i><b>Después de optimizar</b><span>velocidad, SEO, accesibilidad, móvil</span></div><div class="arrow">→</div><div class="st s3"><i>3</i><b>Novedades</b><span>WhatsApp, barra móvil, cookies, 404</span></div></div>
+<div class="cover-shots nov"><figure class="shot-desk"><div class="bar3"><i></i><i></i><i></i><span>Bombay Babu · /</span></div><img src="assets/nuevo-inicio-desk.jpg" alt="Web nueva en escritorio"></figure><figure class="shot-mob"><img src="assets/nov-barra-mob.jpg" alt="Web nueva en móvil"></figure></div>
+<div class="cover-bottom">
+  <div><small>Preparado para</small><img class="client-logo" src="assets/cliente-logo.png" alt="Bombay Babu"></div>
+  <div><small>Preparado por</small><strong>Retuerto Graphic Design</strong><span>Ricardo Retuerto Barrera | Spain-Germany<br>0034 922 971 723 · 0049 30 31878629<br>retuertographicdesign.com</span></div>
+</div>
+<div class="cover-band"></div>
+</section>
+<section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Bombay Babu</span></header><div class="pc">
+<p class="eyebrow">01 · Resumen ejecutivo</p>
+<h2>Tres estados de una misma web</h2>
+<p class="intro">La web actual tiene una imagen cuidada, pero carga más de 200 archivos por página y en móvil tarda entre 3,9 y 9,3 s en mostrar el contenido. La nueva versión <b>mantiene el mismo diseño y las 83 páginas en 8 idiomas</b>, carga varias veces más rápido y añade atajos para <b>reservar, llamar o escribir por WhatsApp</b> a cada restaurante.</p>
+<div class="states3"><div class="sc s1"><p class="sh"><i>1</i>Web actual</p><ul><li>83 páginas en 8 idiomas; 216–251 archivos por página.</li><li>En móvil el contenido principal tarda 3,9–9,3 s.</li><li>15–20 cookies instaladas antes de que el visitante decida.</li><li>11–12 incidencias de accesibilidad por página.</li><li>71 de 83 páginas sin descripción para Google.</li></ul></div><div class="sc s2"><p class="sh"><i>2</i>Después de optimizar</p><ul><li>Mismo diseño, comprobado píxel a píxel en 18 capturas.</li><li>Contenido principal en móvil en 0,7–1,3 s.</li><li>Peso medio por página −63 % y 20–43 archivos.</li><li>Descripción, datos estructurados y llms.txt en todas las páginas.</li><li>0 incidencias de accesibilidad; sin saltos al cargar.</li></ul></div><div class="sc s3"><p class="sh"><i>3</i>Novedades</p><ul><li>Botón de WhatsApp con los 7 restaurantes y el mensaje escrito.</li><li>Barra fija en móvil: Reservar · Llamar · WhatsApp.</li><li>Cookies conformes al RGPD: nada se instala sin permiso.</li><li>Textos y botones a tamaño cómodo en móvil.</li><li>Página 404 propia y enlace «saltar al contenido».</li></ul></div></div>
+<div class="kpis"><div class="kpi"><b>7,8×</b><span>más rápida en móvil en mostrar el contenido principal (media de 4 páginas)</span></div><div class="kpi"><b>−63 %</b><span>de peso medio por página en escritorio (4,88 MB → 1,82 MB)</span></div><div class="kpi k3"><b>20 → 0</b><span>cookies instaladas antes de que el visitante acepte</span></div><div class="kpi k3"><b>1 toque</b><span>para reservar, llamar o escribir por WhatsApp desde el móvil</span></div></div>
+<p class="note">Mediciones de laboratorio con Chromium el 29 de diciembre de 2026 sobre la web actual y la nueva ya publicada: escritorio 1440×900 y móvil 390×844 con red 4G (150 ms, 10 Mbit/s) y CPU ×4 más lenta; mediana de tres pases. Accesibilidad con axe-core (WCAG 2.1 AA).</p>
+</div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>02</b></footer></section>
+<section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Bombay Babu</span></header><div class="pc">
+<p class="eyebrow">02 · Comparativa en tres estados</p>
+<h2>Técnica: velocidad, buscadores y accesibilidad</h2>
+<table class="cmp3"><thead><tr><th></th><th class="s1"><i>1</i>Web actual<small>bombay-babu.com hoy</small></th><th class="s2"><i>2</i>Después de optimizar<small>Lo mismo, hecho mejor</small></th><th class="s3"><i>3</i>Novedades<small>Lo que no existía</small></th></tr></thead><tbody>
+<tr><th>Velocidad en móvil (LCP: tiempo hasta ver el contenido principal)</th><td class="s1">3,9–9,3 s; tres de las cuatro páginas por encima de 7 s</td><td class="s2">0,7–1,3 s en las cuatro páginas medidas</td><td class="s3">—</td></tr>
+<tr><th>Peso y archivos por página</th><td class="s1">3,8–7,1 MB y 227–251 archivos en escritorio</td><td class="s2">1,2–2,3 MB y 27–43 archivos</td><td class="s3">—</td></tr>
+<tr><th>Estabilidad al cargar (CLS)</th><td class="s1">0,05–0,06 en escritorio: el contenido se mueve</td><td class="s2">0–0,001 en todas las páginas</td><td class="s3">—</td></tr>
+<tr><th>Imágenes</th><td class="s1">JPEG y PNG a tamaño completo, sin medidas</td><td class="s2">WebP a su tamaño, con hueco reservado y carga diferida; 16 MB menos en total</td><td class="s3">—</td></tr>
+<tr><th>Estilos</th><td class="s1">80 hojas de estilo en cada página (1,39 MB)</td><td class="s2">Una sola hoja con lo que se usa (243 KB)</td><td class="s3">—</td></tr>
+<tr><th>Buscadores (SEO)</th><td class="s1">71 de 83 páginas sin descripción</td><td class="s2">Descripción en las 83, canonical, Open Graph, hreflang y sitemap con idiomas</td><td class="s3">Ficha de cada restaurante con dirección y teléfono (Restaurant) y llms.txt para asistentes de IA</td></tr>
+<tr><th>Accesibilidad (axe-core)</th><td class="s1">11–12 incidencias por página: logo sin nombre, contraste, menús repetidos</td><td class="s2">0 incidencias</td><td class="s3">Enlace «saltar al contenido» y 404 accesible</td></tr>
+<tr><th>Teléfonos</th><td class="s1">Enlaces como tel:922…, que fallan desde móviles extranjeros</td><td class="s2">Todos con prefijo +34</td><td class="s3">Lista de los 8 teléfonos a un toque</td></tr>
+</tbody></table>
+
+</div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>03</b></footer></section>
+<section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Bombay Babu</span></header><div class="pc">
+<p class="eyebrow">02 · Comparativa en tres estados</p>
+<h2>Negocio: reservas, contacto y confianza</h2>
+<table class="cmp3"><thead><tr><th></th><th class="s1"><i>1</i>Web actual<small>bombay-babu.com hoy</small></th><th class="s2"><i>2</i>Después de optimizar<small>Lo mismo, hecho mejor</small></th><th class="s3"><i>3</i>Novedades<small>Lo que no existía</small></th></tr></thead><tbody>
+<tr><th>Contactar por WhatsApp</th><td class="s1">Iconos de 14 px en el pie de página</td><td class="s2">Zona táctil de 40 px</td><td class="s3">Botón flotante con los 7 restaurantes y el mensaje de reserva ya escrito</td></tr>
+<tr><th>Reservar desde el móvil</th><td class="s1">Hay que abrir el menú y buscar</td><td class="s2">—</td><td class="s3">Barra fija con Reservar · Llamar · WhatsApp en todas las páginas</td></tr>
+<tr><th>Formularios</th><td class="s1">Envío a la web por correo</td><td class="s2">—</td><td class="s3">Envío por WhatsApp al restaurante elegido, con los datos ya escritos</td></tr>
+<tr><th>Cookies</th><td class="s1">15–20 cookies (Google, Meta, YouTube) antes de aceptar; el chat tapa los botones</td><td class="s2">Ninguna antes de decidir; vídeo de fondo sin cookies</td><td class="s3">Aceptar, Rechazar o elegir por categorías, en español e inglés</td></tr>
+<tr><th>Vista móvil</th><td class="s1">Textos de 9,5–11,5 px y botones de 14–35 px</td><td class="s2">Textos de 12 px o más y botones de 40 px o más</td><td class="s3">—</td></tr>
+</tbody></table>
+<p class="tablenote mt2">«—» indica que en ese estado no hay cambio respecto al anterior.</p>
+</div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>04</b></footer></section>
+<section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Bombay Babu</span></header><div class="pc">
+<p class="eyebrow">03 · Rendimiento de las páginas existentes</p>
+<h2>Velocidad de carga: actual frente a optimizada</h2>
+<p class="intro">El <b>LCP</b> mide cuánto tarda en verse el contenido principal; Google considera buena una experiencia con un LCP de 2,5 s o menos.</p>
+<div class="legend"><span><i class="sw o"></i>Web actual (bombay-babu.com)</span><span><i class="sw n"></i>Después de optimizar</span></div>
+<h4 class="chart-title">Contenido principal visible (LCP), en segundos · menos es mejor</h4><div class="chart"><div class="chart-plot"><div class="chart-grid"><span style="left:0.00%"><i>0 s</i></span><span style="left:9.09%"><i>1 s</i></span><span style="left:18.18%"><i>2 s</i></span><span style="left:27.27%"><i>3 s</i></span><span style="left:36.36%"><i>4 s</i></span><span style="left:45.45%"><i>5 s</i></span><span style="left:54.55%"><i>6 s</i></span><span style="left:63.64%"><i>7 s</i></span><span style="left:72.73%"><i>8 s</i></span><span style="left:81.82%"><i>9 s</i></span><span style="left:90.91%"><i>10 s</i></span><span style="left:100.00%"><i>11 s</i></span></div><div class="chart-th" style="left:calc(38mm + (100% - 38mm) * 0.2273)"><b>Umbral Google 2,5 s</b></div>
+<div class="chart-row"><div class="chart-label"><strong>Inicio</strong> escritorio</div><div class="chart-bars"><div class="bar o" style="width:43.78%"></div><span class="val" style="left:43.78%">4,8 s</span><div class="bar n" style="width:1.64%"></div><span class="val n" style="left:1.64%">0,2 s</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Inicio</strong> móvil</div><div class="chart-bars"><div class="bar o" style="width:35.05%"></div><span class="val" style="left:35.05%">3,9 s</span><div class="bar n" style="width:6.95%"></div><span class="val n" style="left:6.95%">0,8 s</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Menú del día</strong> escritorio</div><div class="chart-bars"><div class="bar o" style="width:47.82%"></div><span class="val" style="left:47.82%">5,3 s</span><div class="bar n" style="width:2.58%"></div><span class="val n" style="left:2.58%">0,3 s</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Menú del día</strong> móvil</div><div class="chart-bars"><div class="bar o" style="width:70.15%"></div><span class="val" style="left:70.15%">7,7 s</span><div class="bar n" style="width:7.38%"></div><span class="val n" style="left:7.38%">0,8 s</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Reservas</strong> escritorio</div><div class="chart-bars"><div class="bar o" style="width:49.82%"></div><span class="val" style="left:49.82%">5,5 s</span><div class="bar n" style="width:1.85%"></div><span class="val n" style="left:1.85%">0,2 s</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Reservas</strong> móvil</div><div class="chart-bars"><div class="bar o" style="width:84.51%"></div><span class="val" style="left:84.51%">9,3 s</span><div class="bar n" style="width:6.44%"></div><span class="val n" style="left:6.44%">0,7 s</span></div></div>
+</div></div>
+<h4 class="chart-title">Peso total transferido por página, en MB · menos es mejor</h4><div class="chart"><div class="chart-plot"><div class="chart-grid"><span style="left:0.00%"><i>0 MB</i></span><span style="left:12.50%"><i>1 MB</i></span><span style="left:25.00%"><i>2 MB</i></span><span style="left:37.50%"><i>3 MB</i></span><span style="left:50.00%"><i>4 MB</i></span><span style="left:62.50%"><i>5 MB</i></span><span style="left:75.00%"><i>6 MB</i></span><span style="left:87.50%"><i>7 MB</i></span><span style="left:100.00%"><i>8 MB</i></span></div>
+<div class="chart-row"><div class="chart-label"><strong>Inicio</strong> escritorio</div><div class="chart-bars"><div class="bar o" style="width:50.68%"></div><span class="val" style="left:50.68%">4,05 MB</span><div class="bar n" style="width:28.47%"></div><span class="val n" style="left:28.47%">2,28 MB</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Inicio</strong> móvil</div><div class="chart-bars"><div class="bar o" style="width:30.90%"></div><span class="val" style="left:30.90%">2,47 MB</span><div class="bar n" style="width:11.85%"></div><span class="val n" style="left:11.85%">0,95 MB</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Menú del día</strong> escritorio</div><div class="chart-bars"><div class="bar o" style="width:47.97%"></div><span class="val" style="left:47.97%">3,84 MB</span><div class="bar n" style="width:14.80%"></div><span class="val n" style="left:14.80%">1,18 MB</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Menú del día</strong> móvil</div><div class="chart-bars"><div class="bar o" style="width:48.96%"></div><span class="val" style="left:48.96%">3,92 MB</span><div class="bar n" style="width:14.20%"></div><span class="val n" style="left:14.20%">1,14 MB</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Reservas</strong> escritorio</div><div class="chart-bars"><div class="bar o" style="width:89.33%"></div><span class="val" style="left:89.33%">7,15 MB</span><div class="bar n" style="width:28.81%"></div><span class="val n" style="left:28.81%">2,31 MB</span></div></div>
+<div class="chart-row"><div class="chart-label"><strong>Reservas</strong> móvil</div><div class="chart-bars"><div class="bar o" style="width:88.76%"></div><span class="val" style="left:88.76%">7,10 MB</span><div class="bar n" style="width:28.20%"></div><span class="val n" style="left:28.20%">2,26 MB</span></div></div>
+</div></div>
+</div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>05</b></footer></section>
+<section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Bombay Babu</span></header><div class="pc">
+<p class="eyebrow">03 · Rendimiento</p>
+<h2>Datos completos</h2>
+<table class="data"><thead><tr><th>Página</th><th>Peso</th><th>Peticiones</th><th>LCP</th><th>Estabilidad (CLS)</th><th>Ahorro</th></tr></thead>
+<tbody>
+<tr><th>Inicio · escritorio</th><td>4,05 → <b>2,28 MB</b></td><td>251 → <b>32</b></td><td>4,8 → <b>0,2 s</b></td><td>0,06 → <b>0,00</b></td><td><b>−44 %</b></td></tr>
+<tr><th>Inicio · móvil</th><td>2,47 → <b>0,95 MB</b></td><td>216 → <b>20</b></td><td>3,9 → <b>0,8 s</b></td><td>0,01 → <b>0,00</b></td><td><b>−62 %</b></td></tr>
+<tr><th>Menú del día · escritorio</th><td>3,84 → <b>1,18 MB</b></td><td>234 → <b>27</b></td><td>5,3 → <b>0,3 s</b></td><td>0,05 → <b>0,00</b></td><td><b>−69 %</b></td></tr>
+<tr><th>Menú del día · móvil</th><td>3,92 → <b>1,14 MB</b></td><td>233 → <b>26</b></td><td>7,7 → <b>0,8 s</b></td><td>0,05 → <b>0,00</b></td><td><b>−71 %</b></td></tr>
+<tr><th>Reservas · escritorio</th><td>7,15 → <b>2,31 MB</b></td><td>234 → <b>33</b></td><td>5,5 → <b>0,2 s</b></td><td>0,05 → <b>0,00</b></td><td><b>−68 %</b></td></tr>
+<tr><th>Reservas · móvil</th><td>7,10 → <b>2,26 MB</b></td><td>236 → <b>32</b></td><td>9,3 → <b>0,7 s</b></td><td>0,01 → <b>0,00</b></td><td><b>−68 %</b></td></tr>
+<tr><th>Playa Paraíso · escritorio</th><td>4,47 → <b>1,52 MB</b></td><td>227 → <b>43</b></td><td>4,8 → <b>0,3 s</b></td><td>0,05 → <b>0,00</b></td><td><b>−66 %</b></td></tr>
+<tr><th>Playa Paraíso · móvil</th><td>4,22 → <b>1,50 MB</b></td><td>226 → <b>41</b></td><td>7,2 → <b>1,3 s</b></td><td>0,01 → <b>0,00</b></td><td><b>−64 %</b></td></tr>
+</tbody></table>
+<p class="tablenote">Web actual → después de optimizar. Mediana de tres pases. Umbrales de Google: LCP ≤ 2,5 s y CLS ≤ 0,1.</p>
+
+<div class="cards"><div class="card"><h3>Lo primero, primero</h3><p>La foto de portada se pide antes que nada y el resto de imágenes espera a que el visitante baje.</p></div><div class="card"><h3>Solo lo que se usa</h3><p>De 80 hojas de estilo a una; el menú ya no descarga todas las páginas por adelantado.</p></div><div class="card"><h3>Terceros con permiso</h3><p>Google, Meta y el chat solo se cargan si el visitante acepta las cookies.</p></div></div>
+</div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>06</b></footer></section>
+<section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Bombay Babu</span></header><div class="pc">
+<p class="eyebrow">04 · Hallazgos en la web actual</p>
+<h2>Lo que hoy falla y ya está corregido</h2>
+<div class="shots2"><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>bombay-babu.com</span></div><img src="assets/c-hall-cookies.jpg" alt="Cookies antes de decidir. Se instalan 15–20 cookies al entrar, y el chat tapa los botones Aceptar y Rechazar."><figcaption><b>Cookies antes de decidir.</b> Se instalan 15–20 cookies al entrar, y el chat tapa los botones Aceptar y Rechazar.</figcaption></figure><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>bombay-babu.com</span></div><img src="assets/c-hall-texto.jpg" alt="Texto de 9,5 px. El sello «Book now» y las etiquetas de las tarjetas se leen con dificultad en el móvil."><figcaption><b>Texto de 9,5 px.</b> El sello «Book now» y las etiquetas de las tarjetas se leen con dificultad en el móvil.</figcaption></figure><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>bombay-babu.com</span></div><img src="assets/c-hall-tap.jpg" alt="Botones pequeños. Carrito de 35×25 px e iconos de WhatsApp de 14 px, por debajo de los 40 px recomendados."><figcaption><b>Botones pequeños.</b> Carrito de 35×25 px e iconos de WhatsApp de 14 px, por debajo de los 40 px recomendados.</figcaption></figure><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>bombay-babu.com</span></div><img src="assets/c-hall-pie.jpg" alt="Contacto escondido. Teléfonos y WhatsApp solo en el pie de página, tras desplazarse por toda la web."><figcaption><b>Contacto escondido.</b> Teléfonos y WhatsApp solo en el pie de página, tras desplazarse por toda la web.</figcaption></figure></div>
+</div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>07</b></footer></section>
+<section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Bombay Babu</span></header><div class="pc">
+<p class="eyebrow">05 · Novedades</p>
+<h2>WhatsApp y llamada a un toque</h2>
+<p class="intro">Cada restaurante tiene su propio WhatsApp. Ahora el visitante elige restaurante y el mensaje de reserva ya está escrito.</p><div class="shots2"><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>Bombay Babu · /es/</span></div><img src="assets/nov-wa-desk.jpg" alt="Botón flotante en escritorio. Abre la lista de los 7 restaurantes con WhatsApp y el mensaje preparado."><figcaption><b>Botón flotante en escritorio.</b> Abre la lista de los 7 restaurantes con WhatsApp y el mensaje preparado.</figcaption></figure><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>Bombay Babu · /es/</span></div><img src="assets/c-nov-movil.jpg" alt="Barra fija en móvil. Reservar, Llamar (los 8 teléfonos) y WhatsApp siempre a la vista."><figcaption><b>Barra fija en móvil.</b> Reservar, Llamar (los 8 teléfonos) y WhatsApp siempre a la vista.</figcaption></figure></div>
+<div class="callout"><b>Cómo llega el mensaje.</b> Al elegir, por ejemplo, Callao Salvaje, WhatsApp se abre con este texto listo para enviar:<span class="msg">¡Hola! Me gustaría reservar mesa en Bombay Babu Callao Salvaje.</span></div>
+</div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>08</b></footer></section>
+<section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Bombay Babu</span></header><div class="pc">
+<p class="eyebrow">05 · Novedades</p>
+<h2>Cookies conformes al RGPD</h2>
+<p class="intro">Hasta que el visitante decide no se instala ninguna cookie. Google Analytics, Meta Pixel y el chat de IA solo se cargan con su permiso.</p><div class="shots2"><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>Bombay Babu · /es/</span></div><img src="assets/nov-cookies-desk.jpg" alt="Aceptar, Rechazar o Configurar. Mismo diseño que antes, ahora en el idioma de la página."><figcaption><b>Aceptar, Rechazar o Configurar.</b> Mismo diseño que antes, ahora en el idioma de la página.</figcaption></figure><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>Bombay Babu · /es/</span></div><img src="assets/nov-cookies-ajustes-desk.jpg" alt="Por categorías. Todas desactivadas por defecto; la elección se respeta en cada visita."><figcaption><b>Por categorías.</b> Todas desactivadas por defecto; la elección se respeta en cada visita.</figcaption></figure></div>
+<div class="cols3 mt"><div><h3>0 cookies al entrar</h3><p>Antes: 15–20, de Google, Meta y YouTube.</p></div><div><h3>Vídeo sin rastreo</h3><p>El vídeo de portada usa el modo sin cookies de YouTube.</p></div><div><h3>Se puede cambiar</h3><p>El panel se vuelve a abrir desde los enlaces de cookies.</p></div></div>
+</div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>09</b></footer></section>
+<section class="page"><header class="ph"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><span>Web actual, optimización y novedades · Bombay Babu</span></header><div class="pc">
+<p class="eyebrow">05 · Novedades</p>
+<h2>Móvil más cómodo y página 404</h2>
+<div class="shots2"><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>Bombay Babu · /</span></div><img src="assets/c-nov-pie.jpg" alt="Textos y botones legibles. Mínimo 12 px de texto y 40 px para tocar en todas las páginas medidas."><figcaption><b>Textos y botones legibles.</b> Mínimo 12 px de texto y 40 px para tocar en todas las páginas medidas.</figcaption></figure><figure class="nshot "><div class="bar3"><i></i><i></i><i></i><span>Bombay Babu · /pagina-inexistente/</span></div><img src="assets/nov-404-desk.jpg" alt="404 propia. En dos idiomas, con accesos a carta, reservas, restaurantes y teléfonos."><figcaption><b>404 propia.</b> En dos idiomas, con accesos a carta, reservas, restaurantes y teléfonos.</figcaption></figure></div>
+<div class="cols3 mt"><div><h3>0 problemas en móvil</h3><p>Sin desbordes, textos pequeños ni botones diminutos.</p></div><div><h3>Saltar al contenido</h3><p>Quien navega con teclado llega al contenido de una pulsación.</p></div><div><h3>Mismo diseño</h3><p>Todo integrado con los colores y tipografías de la marca.</p></div></div>
+<div class="sign"><img src="assets/rgd-logo.png" alt="Retuerto Graphic Design"><div><strong>Ricardo Retuerto Barrera</strong><span>Retuerto Graphic Design | Spain-Germany</span><span>0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span></div></div>
+</div><footer class="pf"><span>Retuerto Graphic Design · Ricardo Retuerto Barrera | Spain-Germany | 0034 922 971 723 · 0049 30 31878629 · retuertographicdesign.com</span><b>10</b></footer></section>
+</body></html>
